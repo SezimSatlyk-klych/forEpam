@@ -1,0 +1,322 @@
+[
+  {
+    "id": "opening-italian-game",
+    "title": "Italian Game",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "C50-C54",
+    "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+    "side": "white",
+    "tags": ["open game", "1.e4", "development", "f7 weakness", "Giuoco Piano", "Evans Gambit", "Two Knights"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Italian Game is one of the oldest openings. White develops the knight and puts the bishop on c4, aiming at the f7 square, which in the opening is defended only by the black king.",
+      "Main answers for Black: 3...Bc5 (Giuoco Piano, 'quiet game'), 3...Nf6 (Two Knights Defence, sharper; after 4.Ng5 d5 5.exd5 Black should play 5...Na5, not 5...Nxd5? which allows the Fried Liver Attack 6.Nxf7). Against 3...Bc5 White can choose the slow Giuoco Pianissimo with c3, d3 and O-O, or the Evans Gambit 4.b4, sacrificing a pawn for fast development and a strong centre after c3 and d4.",
+      "Typical plans: White prepares d2-d4 with c2-c3; Black often keeps the e5 pawn with ...d6 and develops with ...Nf6, ...O-O and ...a6 to keep the bishop safe. It is an excellent first opening because it teaches centre control, quick development and castling."
+    ]
+  },
+  {
+    "id": "opening-ruy-lopez",
+    "title": "Ruy Lopez (Spanish Opening)",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "C60-C99",
+    "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+    "side": "white",
+    "tags": ["open game", "1.e4", "Morphy Defence", "Berlin Defence", "Marshall Attack", "Closed Ruy Lopez"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Ruy Lopez attacks the knight that defends e5. The threat is not immediate: after 3...a6 4.Bxc6 dxc6 5.Nxe5 Black regains the pawn with 5...Qd4. The pressure is long-term and strategic.",
+      "Main lines: 3...a6 (Morphy Defence) 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O 9.h3 is the Closed Ruy Lopez with slow manoeuvring (Nbd2-f1-g3). After 7...O-O 8.c3 Black can play the Marshall Attack 8...d5, a pawn sacrifice for a kingside attack. 3...Nf6 is the Berlin Defence, famous for the solid 'Berlin endgame' after 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8.",
+      "Key ideas: White plays c3 and d4 to build a big centre, keeps the light-squared bishop on the a2-g8 diagonal, and often attacks on the kingside with knight manoeuvres. Black seeks counterplay with ...b5, ...c5 and ...Na5 on the queenside."
+    ]
+  },
+  {
+    "id": "opening-scotch-game",
+    "title": "Scotch Game",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "C44-C45",
+    "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4",
+    "side": "white",
+    "tags": ["open game", "1.e4", "open centre", "Mieses Variation"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "In the Scotch White opens the centre immediately with 3.d4. After 3...exd4 4.Nxd4 White has a pawn on e4 against no black centre pawn, which gives space and free piece play.",
+      "Black's main replies are 4...Bc5 (attacking the d4 knight; White answers 5.Be3 or 5.Nxc6) and 4...Nf6 5.Nxc6 bxc6 6.e5 Qe7 7.Qe2 Nd5 8.c4, the Mieses Variation, where Black gets the bishop pair but a damaged pawn structure.",
+      "The Scotch is simple to learn because play is concrete and less theory-heavy than the Ruy Lopez. Typical mistake for Black: playing passively and letting White build pressure along the open e- and d-files."
+    ]
+  },
+  {
+    "id": "opening-kings-gambit",
+    "title": "King's Gambit",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "C30-C39",
+    "moves": "1.e4 e5 2.f4",
+    "side": "white",
+    "tags": ["gambit", "1.e4", "romantic chess", "attack", "f-file"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The King's Gambit offers the f-pawn to deflect Black's e5 pawn, open the f-file and build a centre with d4. It was the favourite opening of the 19th-century romantic era.",
+      "After 2...exf4 (King's Gambit Accepted) White usually plays 3.Nf3 to prevent ...Qh4+. Black can try to keep the pawn with ...g5, or return it for development with ...d5 or ...Nf6. Declining with 2...Bc5 is also popular, because the bishop stops White from castling kingside comfortably.",
+      "Risks: the move f4 weakens the e1-h4 diagonal and White's own king. It is a good weapon in fast games and for learning attacking play, but objectively Black equalises with accurate play."
+    ]
+  },
+  {
+    "id": "opening-petrov-defence",
+    "title": "Petrov's Defence (Russian Game)",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "C42-C43",
+    "moves": "1.e4 e5 2.Nf3 Nf6",
+    "side": "black",
+    "tags": ["open game", "symmetrical", "solid", "trap", "1.e4 e5"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "In the Petrov Black counter-attacks e4 instead of defending e5. It is one of the most solid replies to 1.e4 and is used at top level to draw with Black.",
+      "Main line: 3.Nxe5 d6! 4.Nf3 Nxe4 5.d4 d5. The order matters: 3...Nxe4? is a classic beginner mistake because of 4.Qe2!, and if 4...Nf6?? then 5.Nc6+ is a discovered attack that wins the black queen. After 4.Qe2 Black must play 4...Qe7, but loses a pawn after 5.Qxe4 d6 6.d4.",
+      "Strategic character: symmetrical pawn structures, few weaknesses, and play based on piece activity. Good for players who want a reliable defence with little risk."
+    ]
+  },
+  {
+    "id": "opening-sicilian-defence",
+    "title": "Sicilian Defence",
+    "category": "opening",
+    "level": "advanced",
+    "eco": "B20-B99",
+    "moves": "1.e4 c5",
+    "side": "black",
+    "tags": ["semi-open game", "1.e4", "Najdorf", "Dragon", "Sveshnikov", "asymmetry", "counter-attack"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Sicilian is the most popular and ambitious answer to 1.e4. Black fights for d4 with a flank pawn, creating an asymmetrical position. In the Open Sicilian (2.Nf3 and 3.d4 cxd4 4.Nxd4) Black trades a wing pawn for White's centre pawn and gets a half-open c-file.",
+      "Main systems: Najdorf 2...d6 ... 5...a6 (B90-B99), flexible and very theoretical; Dragon 5...g6 with the bishop on g7 (B70-B79), where White often plays the Yugoslav Attack with Be3, f3, Qd2 and O-O-O; Sveshnikov 2...Nc6 ... 4...Nf6 5.Nc3 e5, accepting a hole on d5 for activity. Anti-Sicilians such as 2.c3 (Alapin) and the Rossolimo 2.Nf3 Nc6 3.Bb5 avoid theory.",
+      "Typical play: White attacks on the kingside, Black counter-attacks on the queenside along the c-file, often with the exchange sacrifice ...Rxc3. It requires a lot of theory and is recommended for intermediate and advanced players."
+    ]
+  },
+  {
+    "id": "opening-french-defence",
+    "title": "French Defence",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "C00-C19",
+    "moves": "1.e4 e6 2.d4 d5",
+    "side": "black",
+    "tags": ["semi-open game", "1.e4", "pawn chain", "Winawer", "Advance Variation", "Tarrasch", "bad bishop"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "In the French Black prepares ...d5 with ...e6. The result is a solid but slightly cramped position. The typical long-term problem is Black's light-squared bishop on c8, blocked by the e6 pawn (the 'bad French bishop').",
+      "Main lines: 3.Nc3 Bb4 (Winawer) or 3...Nf6 (Classical); 3.Nd2 (Tarrasch) avoids the pin; 3.e5 (Advance) creates the pawn chain d4-e5 against e6-d5. Against pawn chains Black attacks the base: ...c5 hits d4 and ...f6 hits e5. The Exchange Variation 3.exd5 exd5 leads to symmetrical, quiet positions.",
+      "Ideas to remember: the bishop can be activated via ...b6 and ...Ba6 or ...Bd7-b5, and Black often gets counterplay on the queenside while White attacks the kingside using the space given by e5."
+    ]
+  },
+  {
+    "id": "opening-caro-kann-defence",
+    "title": "Caro-Kann Defence",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "B10-B19",
+    "moves": "1.e4 c6 2.d4 d5",
+    "side": "black",
+    "tags": ["semi-open game", "1.e4", "solid", "Classical Variation", "Advance Variation", "good bishop"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Caro-Kann prepares ...d5 with ...c6. Unlike the French, the light-squared bishop is not locked in: it can go to f5 or g4 before ...e6. The defence is known for its solid pawn structure and good endgames for Black.",
+      "Main lines: Classical 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 h6; Advance 3.e5 Bf5 followed by ...e6 and ...c5; Exchange 3.exd5 cxd5 with a Carlsbad-like structure; Panov-Botvinnik 3.exd5 cxd5 4.c4, leading to isolated queen's pawn positions.",
+      "Recommended for players who prefer safe positions and plan to outplay the opponent later. Common mistake: delaying development and allowing White a strong kingside space advantage with h4-h5."
+    ]
+  },
+  {
+    "id": "opening-scandinavian-defence",
+    "title": "Scandinavian Defence",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "B01",
+    "moves": "1.e4 d5 2.exd5 Qxd5",
+    "side": "black",
+    "tags": ["1.e4", "early queen", "simple plan", "low theory"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Scandinavian challenges e4 immediately. After 2.exd5 Qxd5 3.Nc3 the queen is attacked and must move, usually to a5 or d6 (3...Qa5 is the classical line, 3...Qd6 is the modern one). The alternative 2...Nf6 recaptures with the knight later.",
+      "Typical setup for Black: ...Nf6, ...c6, ...Bf5 or ...Bg4, ...e6 and short castling. This gives a Caro-Kann-like structure with an active light-squared bishop.",
+      "It is popular at club level because Black's plans are always the same and the theory is short. The cost is the tempo lost with the queen, so Black must avoid further queen moves and finish development quickly."
+    ]
+  },
+  {
+    "id": "opening-pirc-defence",
+    "title": "Pirc Defence",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "B07-B09",
+    "moves": "1.e4 d6 2.d4 Nf6 3.Nc3 g6",
+    "side": "black",
+    "tags": ["hypermodern", "1.e4", "fianchetto", "Austrian Attack", "counter-attack"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Pirc is a hypermodern defence: Black allows White to build a big centre with e4 and d4 and plans to attack it later with ...c5 or ...e5 and the fianchettoed bishop on g7.",
+      "White's main tries: the Austrian Attack 4.f4, building a huge centre and attacking with e5; the Classical 4.Nf3 with Be2 and O-O; and the 150 Attack with Be3, Qd2, Bh6 and h4, aiming to exchange the g7 bishop and mate on the h-file.",
+      "Black must time the central counter-strike well. If Black is too slow, White's centre becomes crushing; if the centre is undermined correctly, the white pawns become targets."
+    ]
+  },
+  {
+    "id": "opening-queens-gambit",
+    "title": "Queen's Gambit",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "D06-D69",
+    "moves": "1.d4 d5 2.c4",
+    "side": "white",
+    "tags": ["closed game", "1.d4", "QGD", "QGA", "Exchange Variation", "minority attack"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Queen's Gambit is not a real gambit: if Black takes with 2...dxc4 (Queen's Gambit Accepted, D20-D29), White regains the pawn easily with e3 and Bxc4 or Qa4+. The idea of 2.c4 is to remove Black's d5 pawn from the centre.",
+      "Queen's Gambit Declined 2...e6 (D30-D69) is a classical, solid defence: 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3. In the Exchange Variation (cxd5 exd5) White often uses the minority attack: pawns b4-b5 against Black's a7-b7-c6 to create a weak pawn on c6. The Slav 2...c6 is the other main defence.",
+      "Typical Black plan: free the position with ...c5 or ...e5 at the right moment, and solve the problem of the c8 bishop (for example ...b6 and ...Bb7)."
+    ]
+  },
+  {
+    "id": "opening-slav-defence",
+    "title": "Slav Defence",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "D10-D19",
+    "moves": "1.d4 d5 2.c4 c6",
+    "side": "black",
+    "tags": ["closed game", "1.d4", "solid", "Semi-Slav", "Meran"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Slav defends d5 with the c-pawn, keeping the c8 bishop free to develop to f5 or g4. Main line: 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5, where Black takes on c4 and White uses a4 to stop ...b5.",
+      "The Semi-Slav (with both ...c6 and ...e6) leads to sharp lines like the Meran (5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5) and the Botvinnik Variation. The Exchange Slav (cxd5 cxd5) is symmetrical and drawish.",
+      "Plans: Black aims for a solid structure and active minor pieces; White tries to use space and the e4 break. It is a reliable choice against 1.d4 for players who like the Caro-Kann against 1.e4, because the ideas are similar."
+    ]
+  },
+  {
+    "id": "opening-london-system",
+    "title": "London System",
+    "category": "opening",
+    "level": "beginner",
+    "eco": "D02, A46, A48",
+    "moves": "1.d4 d5 2.Bf4 (or 2.Nf3 and 3.Bf4)",
+    "side": "white",
+    "tags": ["system opening", "1.d4", "pyramid structure", "low theory", "club repertoire"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The London System is a setup rather than a sequence of forcing moves. White develops the dark-squared bishop to f4 early, then plays e3, c3, Nf3, Bd3, Nbd2 and O-O, building the 'pyramid' c3-d4-e3.",
+      "Standard ideas: the knight jump Ne5 supported by f4 in some lines; a kingside attack with Qf3 or Qe2, g4 and h4 if Black castles short; and the defensive retreat Bf4-g3 against ...Nh5. A known nuance: after an early ...c5 and ...Qb6, White must decide how to defend b2 (Qb3 or Qc1).",
+      "It is very popular at club level because the same plan works against almost every Black setup. The downside is that it rarely gives a big advantage, so players need good middlegame understanding."
+    ]
+  },
+  {
+    "id": "opening-kings-indian-defence",
+    "title": "King's Indian Defence",
+    "category": "opening",
+    "level": "advanced",
+    "eco": "E60-E99",
+    "moves": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6",
+    "side": "black",
+    "tags": ["hypermodern", "1.d4", "fianchetto", "kingside attack", "Mar del Plata", "Samisch"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "In the King's Indian Black lets White occupy the centre, then strikes with ...e5 or ...c5. The g7 bishop becomes very strong once the centre opens.",
+      "Classical main line: 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7, the Mar del Plata. The plans are opposite: White attacks on the queenside with b4 and c5, Black attacks the white king with ...Nd7 (or ...Ne8), ...f5, ...f4 and ...g5. Other systems: Samisch 5.f3, Four Pawns Attack 5.f4, and the Fianchetto Variation with g3.",
+      "The King's Indian is ideal for dynamic players who accept risk. Timing matters more than memorised moves: who arrives first with the attack usually wins."
+    ]
+  },
+  {
+    "id": "opening-nimzo-indian-defence",
+    "title": "Nimzo-Indian Defence",
+    "category": "opening",
+    "level": "advanced",
+    "eco": "E20-E59",
+    "moves": "1.d4 Nf6 2.c4 e6 3.Nc3 Bb4",
+    "side": "black",
+    "tags": ["hypermodern", "1.d4", "pin", "doubled pawns", "Rubinstein", "Classical Variation"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Nimzo-Indian pins the c3 knight to stop White from playing e4. Black is often ready to give the bishop for the knight with ...Bxc3, doubling White's c-pawns in return for the bishop pair.",
+      "Main replies: 4.e3 (Rubinstein), solid development with Bd3 and Nge2 or Nf3; 4.Qc2 (Classical), recapturing on c3 with the queen to avoid doubled pawns; 4.a3 (Samisch), forcing the exchange immediately and accepting doubled pawns for the bishop pair and a big centre.",
+      "Strategic themes: control of e4, the value of the bishop pair versus structural weaknesses, and blockading doubled pawns with ...c5, ...b6 and ...Ba6. It is considered one of the soundest defences against 1.d4."
+    ]
+  },
+  {
+    "id": "opening-grunfeld-defence",
+    "title": "Grünfeld Defence",
+    "category": "opening",
+    "level": "advanced",
+    "eco": "D70-D99",
+    "moves": "1.d4 Nf6 2.c4 g6 3.Nc3 d5",
+    "side": "black",
+    "tags": ["hypermodern", "1.d4", "Exchange Variation", "centre attack", "fianchetto"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "In the Grünfeld Black gives White a big pawn centre and then attacks it with pieces and pawns. Main line: 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7, the Exchange Variation, with White holding pawns on c3, d4 and e4.",
+      "Black's attack on the centre comes from the g7 bishop, ...c5, ...Nc6 and ...Qa5 or ...Bg4. White tries to keep the centre stable with Be3, Rc1 and Nf3 (or the Bc4/Ne2 setup) and to push d5 at the right moment.",
+      "It is a very concrete and theoretical opening. Black often accepts a worse-looking structure in exchange for pressure on d4 and a strong queenside majority in the endgame."
+    ]
+  },
+  {
+    "id": "opening-catalan",
+    "title": "Catalan Opening",
+    "category": "opening",
+    "level": "advanced",
+    "eco": "E01-E09",
+    "moves": "1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2",
+    "side": "white",
+    "tags": ["closed game", "1.d4", "fianchetto", "long diagonal", "positional"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Catalan combines the Queen's Gambit with a kingside fianchetto. The g2 bishop presses along the long diagonal h1-a8 against Black's queenside, especially b7 and the a8 rook.",
+      "Black chooses between the Open Catalan 4...dxc4, trying to hold the extra pawn with ...b5 or returning it for development, and the Closed Catalan 4...Be7 with ...c6 and ...Nbd7, keeping a solid structure.",
+      "Typical White plans: regain c4 with Qc2 or Qa4+, put rooks on the c- and d-files, and use the long-term pressure. The Catalan is a positional opening favoured by players who like small, lasting advantages."
+    ]
+  },
+  {
+    "id": "opening-english-opening",
+    "title": "English Opening",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "A10-A39",
+    "moves": "1.c4",
+    "side": "white",
+    "tags": ["flank opening", "1.c4", "Reversed Sicilian", "Botvinnik system", "transpositions"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The English Opening controls d5 from the flank. It is flexible and can transpose into Queen's Gambit, Nimzo-Indian or King's Indian structures.",
+      "Main replies: 1...e5 (Reversed Sicilian), where White is a Sicilian player with an extra tempo, usually with Nc3, g3 and Bg2; 1...c5 (Symmetrical English); and 1...Nf6 or 1...e6, which often lead to 1.d4 positions. The Botvinnik system (c4, Nc3, g3, Bg2, e4, d3, Nge2) builds a grip on d5.",
+      "It suits positional players who prefer understanding structures to memorising long forcing lines."
+    ]
+  },
+  {
+    "id": "opening-reti-opening",
+    "title": "Réti Opening",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "A04-A09",
+    "moves": "1.Nf3 d5 2.c4",
+    "side": "white",
+    "tags": ["hypermodern", "1.Nf3", "flank opening", "fianchetto"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Réti is the classic hypermodern opening named after Richard Réti. White does not occupy the centre with pawns at once but attacks it from the flanks with c4 and a kingside fianchetto (g3, Bg2).",
+      "After 1.Nf3 d5 2.c4, Black can push 2...d4, defend with 2...c6 or 2...e6, or take 2...dxc4. White keeps options to transpose to the Catalan, English or Queen's Gambit.",
+      "The idea is to provoke Black's central pawns forward and then undermine them. Good for players who like flexible move orders."
+    ]
+  },
+  {
+    "id": "opening-dutch-defence",
+    "title": "Dutch Defence",
+    "category": "opening",
+    "level": "intermediate",
+    "eco": "A80-A99",
+    "moves": "1.d4 f5",
+    "side": "black",
+    "tags": ["1.d4", "e4 control", "Stonewall", "Leningrad", "kingside attack", "unbalanced"],
+    "source": "Compiled from standard opening theory (public domain chess knowledge)",
+    "content": [
+      "The Dutch fights for the e4 square with the f-pawn and creates unbalanced positions. It slightly weakens Black's king and the e8-h5 diagonal.",
+      "Main setups: the Stonewall (pawns on c6, d5, e6, f5), solid but with a weak e5 square and a passive c8 bishop; the Leningrad (...g6, ...Bg7, ...d6), similar to the King's Indian; and the Classical (...e6, ...Be7, ...d6). Anti-Dutch tries include 2.Bg5 and the Staunton Gambit 2.e4.",
+      "Black often attacks on the kingside with ...Qe8-h5 and ...g5. It is a fighting choice against 1.d4 for players who want winning chances with Black."
+    ]
+  }
+]

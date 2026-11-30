@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tactic-fork",
+    "title": "Fork (Double Attack)",
+    "category": "tactic",
+    "level": "beginner",
+    "tags": ["double attack", "knight fork", "royal fork", "pawn fork"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A fork is a move where one piece attacks two or more enemy pieces at the same time. The opponent can usually save only one of them.",
+      "Knights are the best forking pieces because their attack cannot be blocked and they often attack pieces of higher value. A 'royal fork' attacks king and queen at once (for example a knight check on c7 hitting the king on e8 and the rook on a8 is the classic 'family fork' pattern). Pawn forks (for example e4-e5 hitting knights on d6 and f6) and queen forks (a check that also attacks a loose piece) are also common.",
+      "How to find forks: look for undefended pieces ('loose pieces drop off') and for squares from which a knight or queen would attack two targets, then check whether you can reach that square with tempo, ideally with check."
+    ]
+  },
+  {
+    "id": "tactic-pin",
+    "title": "Pin",
+    "category": "tactic",
+    "level": "beginner",
+    "tags": ["absolute pin", "relative pin", "line piece", "bishop", "rook"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A pin is when a bishop, rook or queen attacks a piece that cannot move without exposing a more valuable piece behind it.",
+      "Absolute pin: the piece behind is the king, so the pinned piece legally cannot move (for example Bb5 pinning the c6 knight to the king on e8 after ...d6). Relative pin: the piece behind is valuable, like the queen (for example Bg5 pinning the f6 knight to the queen on d8), so moving is legal but costly.",
+      "How to exploit a pin: attack the pinned piece again, preferably with a pawn ('pile up on the pinned piece'). How to break a pin: interpose another piece, move the piece behind, or counter-attack the pinning piece (for example ...h6 and ...g5 against a bishop on g5, if the king position allows it)."
+    ]
+  },
+  {
+    "id": "tactic-skewer",
+    "title": "Skewer",
+    "category": "tactic",
+    "level": "beginner",
+    "tags": ["x-ray", "line piece", "reverse pin", "endgame tactic"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A skewer is the reverse of a pin: a line piece attacks a valuable piece, and when that piece moves away, a less valuable piece behind it is captured.",
+      "Typical example: a rook check along a rank forces the king to move and then the rook captures the queen or rook standing on the same line. In rook endgames a skewer often decides the game when a pawn promotes: if the new queen and the enemy king are on one line, a rook check from the side wins the queen.",
+      "To spot skewers, check whether the enemy king or queen is on the same file, rank or diagonal as another enemy piece with nothing between them except empty squares."
+    ]
+  },
+  {
+    "id": "tactic-discovered-attack",
+    "title": "Discovered Attack and Discovered Check",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["discovered check", "battery", "unmasking", "double check"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A discovered attack happens when one piece moves out of the way and uncovers an attack by a line piece behind it. The moving piece can make its own threat at the same time, creating two threats with one move.",
+      "If the uncovered attack is on the king it is a discovered check, which is especially strong because the moving piece can go anywhere, even capture a defended piece or attack the queen. A double check (both pieces give check) can only be answered by a king move.",
+      "Example: in the Petrov trap 1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nxe4? 4.Qe2 Nf6?? 5.Nc6+ the knight move discovers check from the e2 queen and attacks the d8 queen at the same time."
+    ]
+  },
+  {
+    "id": "tactic-deflection-decoy",
+    "title": "Deflection and Decoy",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["deflection", "decoy", "sacrifice", "forcing moves"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "Deflection forces an enemy piece away from an important duty, for example a rook that guards the back rank or a piece that defends another piece. Usually it is done with a capture or check that must be answered.",
+      "Decoy (attraction) is the opposite: it lures an enemy piece, often the king or queen, onto a bad square, typically with a sacrifice, so that a fork, skewer or mate becomes possible.",
+      "Practical method: ask 'Which enemy piece is doing an important job?' (deflection) and 'On which square would the enemy king or queen be lost?' (decoy). Then look for a forcing move that achieves it."
+    ]
+  },
+  {
+    "id": "tactic-overloading",
+    "title": "Overloading",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["overloaded piece", "defender", "two duties"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A piece is overloaded when it must defend two things at once. If you attack one of them, the defender cannot cover both.",
+      "Typical case: a queen defends both a rook on the back rank and a pawn in front of the king. Capturing the pawn with check forces the queen to recapture, and then the rook falls, or vice versa.",
+      "To find overloading, list what each enemy defender protects. Any piece with two jobs is a target; capturing one of the protected objects often wins material."
+    ]
+  },
+  {
+    "id": "tactic-removing-the-defender",
+    "title": "Removing the Defender",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["capture the guard", "undermining", "exchange sacrifice"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "Removing the defender (capturing the guard) means eliminating the piece that protects a key square or piece, so that the target becomes undefended.",
+      "Common forms: exchanging or capturing a knight on f6 that defends h7 before a mate with the queen; an exchange sacrifice (rook for minor piece) that removes the only defender of a weak square; or attacking the defender with a pawn so it must move away.",
+      "It is closely related to deflection; the difference is that the defender is destroyed rather than forced to move."
+    ]
+  },
+  {
+    "id": "tactic-back-rank-mate",
+    "title": "Back-Rank Mate",
+    "category": "tactic",
+    "level": "beginner",
+    "tags": ["checkmate pattern", "luft", "back rank", "rook", "queen"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A back-rank mate happens when a rook or queen gives check on the first (or eighth) rank and the king is trapped by its own pawns in front of it, for example a king on g8 with pawns on f7, g7 and h7.",
+      "Prevention: make 'luft' (an escape square) with h3/h6 or g3/g6 when there is a quiet moment, and keep a rook or minor piece guarding the back rank.",
+      "Many combinations use back-rank weakness indirectly: a defender of the back rank is overloaded or deflected, and then a heavy piece mates. Always check the back rank before grabbing material."
+    ]
+  },
+  {
+    "id": "tactic-smothered-mate",
+    "title": "Smothered Mate",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["checkmate pattern", "knight", "queen sacrifice", "Philidor's legacy"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A smothered mate is a knight checkmate against a king surrounded by its own pieces, so it has no flight squares.",
+      "Classic sequence (Philidor's legacy) with Black king on h8 and rook on f8: Nf7+ Kg8, Nh6+ (double check with the queen on the a2-g8 diagonal) Kh8, Qg8+! Rxg8, Nf7#. The queen sacrifice decoys the rook onto g8 to block the king's last square.",
+      "The simplest version appears in the opening: 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Qe2 Ngf6?? 6.Nd6#."
+    ]
+  },
+  {
+    "id": "tactic-greek-gift",
+    "title": "Greek Gift Sacrifice (Bxh7+)",
+    "category": "tactic",
+    "level": "advanced",
+    "tags": ["bishop sacrifice", "kingside attack", "h7", "attack on the castled king"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "The Greek Gift is the bishop sacrifice Bxh7+ against a king castled on g8. After ...Kxh7, White continues Ng5+ and brings the queen to h5 or d3 (via the b1-h7 diagonal) with a mating attack.",
+      "Typical conditions: a white bishop on d3, a knight that can reach g5, the queen able to reach h5, no black knight on f6 (often driven away by e5), and no black piece able to defend h7 easily, such as a knight on f8 or a bishop that can go to f5.",
+      "Before sacrificing, check the defences: after Ng5+ the king can go to g8, g6 or h6, and each must be calculated. If the black queen or bishop can take on g5, the sacrifice may fail."
+    ]
+  },
+  {
+    "id": "tactic-zwischenzug",
+    "title": "Zwischenzug (In-Between Move)",
+    "category": "tactic",
+    "level": "intermediate",
+    "tags": ["intermezzo", "in-between move", "calculation", "forcing moves"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A zwischenzug is an unexpected forcing move (usually a check, capture or strong threat) played instead of the obvious recapture or reply.",
+      "Example idea: your opponent exchanges pieces expecting you to recapture, but first you give a check that wins a tempo or a pawn, and only then recapture.",
+      "Training tip: in every exchange sequence ask 'Do I have to recapture right now?' and look at checks, captures and threats first (the CCT order)."
+    ]
+  },
+  {
+    "id": "tactic-calculation-method",
+    "title": "Calculation Method: Checks, Captures, Threats",
+    "category": "tactic",
+    "level": "beginner",
+    "tags": ["CCT", "blunder check", "calculation", "thinking process"],
+    "source": "Compiled from standard tactics manuals (public domain chess knowledge)",
+    "content": [
+      "A simple thinking process for every move: first look at all checks, then all captures, then all threats, for both sides. Forcing moves limit the opponent's answers and are easier to calculate.",
+      "Before playing a move, do a blunder check: Which pieces become undefended? Which squares near my king become weak? What is my opponent's most forcing reply?",
+      "Most tactical patterns (forks, pins, skewers, discoveries, back-rank mates) are found by this routine rather than by inspiration."
+    ]
+  }
+]

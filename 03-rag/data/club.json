@@ -1,0 +1,55 @@
+[
+  {
+    "id": "club-beginner-repertoire",
+    "title": "Knight Fork Club: Beginner Repertoire (rating below 1200)",
+    "category": "repertoire",
+    "level": "beginner",
+    "tags": ["club repertoire", "beginner", "Italian Game", "Caro-Kann", "Queen's Gambit Declined", "coach recommendation"],
+    "source": "Fictional club document written for this project (demo of private knowledge)",
+    "content": [
+      "Coach Aidana's recommendation for students rated below 1200 in the Knight Fork Chess Club: As White, play 1.e4 and the Italian Game (Giuoco Pianissimo setup with c3, d3, O-O, Re1 and Nbd2-f1-g3). Do not play the Evans Gambit before the Intermediate group.",
+      "As Black against 1.e4, play the Caro-Kann Defence with the Classical Variation (4...Bf5). Against 1.d4, play the Queen's Gambit Declined with 2...e6, 3...Nf6, ...Be7 and ...O-O. Against anything else (1.c4, 1.Nf3), set up with ...d5, ...Nf6, ...e6 and ...c6.",
+      "Rule of the group: no more than 8 moves of opening theory are required; the rest must be played by opening principles. The repertoire is reviewed every September."
+    ]
+  },
+  {
+    "id": "club-intermediate-repertoire",
+    "title": "Knight Fork Club: Intermediate Repertoire (rating 1200-1700)",
+    "category": "repertoire",
+    "level": "intermediate",
+    "tags": ["club repertoire", "intermediate", "Ruy Lopez", "Scotch", "Sicilian Najdorf", "Nimzo-Indian", "coach recommendation"],
+    "source": "Fictional club document written for this project (demo of private knowledge)",
+    "content": [
+      "For students rated 1200-1700 the club switches White to the Scotch Game (first year) and then the Ruy Lopez with the Closed main line (second year). Students who prefer 1.d4 may choose the London System instead, with coach approval.",
+      "As Black against 1.e4, each student chooses either the Sicilian Najdorf (for tactical players) or 1...e5 with the Berlin Defence (for positional players). Against 1.d4, the main defence is the Nimzo-Indian, with the Queen's Indian (3...b6) against 3.Nf3.",
+      "Every student keeps an opening file (Lichess study) with at least 3 annotated model games per line, checked by the coach once per month."
+    ]
+  },
+  {
+    "id": "club-weekly-training-plan",
+    "title": "Knight Fork Club: Weekly Training Plan",
+    "category": "repertoire",
+    "level": "beginner",
+    "tags": ["training plan", "schedule", "puzzles", "endgame practice", "club rules"],
+    "source": "Fictional club document written for this project (demo of private knowledge)",
+    "content": [
+      "Monday 18:00-19:30: tactics session. 30 puzzles on the theme of the week (forks, pins, back-rank mates, discovered attacks), solved on the board without moving pieces.",
+      "Wednesday 18:00-19:30: endgame workshop. Beginners: opposition, rule of the square, basic mates with queen and rook. Intermediate group: Lucena and Philidor positions, rook behind passed pawns.",
+      "Friday 18:00-20:00: training games with a 15+10 time control, followed by analysis of one game per student. Saturday 11:00: rapid club tournament (10+5), results count for the internal club rating.",
+      "Homework every week: 10 puzzles per day, one annotated own game, and playing through one classic master game in the student's main opening."
+    ]
+  },
+  {
+    "id": "club-tournament-rules",
+    "title": "Knight Fork Club: Tournament Preparation and Club Rules",
+    "category": "repertoire",
+    "level": "beginner",
+    "tags": ["tournament", "preparation", "club rules", "rating", "fair play"],
+    "source": "Fictional club document written for this project (demo of private knowledge)",
+    "content": [
+      "Students may enter official rated tournaments after playing at least 20 games in the Saturday club tournament and passing the coach's endgame test (Lucena, Philidor, queen and rook mates).",
+      "Before a tournament: one week of no new openings, only revision of the club repertoire; review the last 5 games of known opponents; sleep at least 8 hours before each round.",
+      "During a game: write down every move, use the CCT routine (checks, captures, threats) before each move, and spend at least 30 seconds on every move after the opening. Phones must be switched off and handed to the arbiter. Draw offers are allowed only after move 30."
+    ]
+  }
+]
