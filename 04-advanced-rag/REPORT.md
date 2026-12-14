@@ -4,7 +4,7 @@ System under test: **ChessMentor**, the RAG chess coach from [Module 3](../03-ra
 evaluation environment and the improvements. The tables between `AUTO` comments are written by `eval/run_eval.py`.
 
 <!-- AUTO:env -->
-Last automated run: 2026-12-14 22:18 · Darwin arm64 · embeddings `nomic-embed-text` (768 d) · LLM `llama3.2` · index 77 chunks · 39 dev / 72 test answerable questions
+Last automated run: 2026-12-14 23:00 · Darwin arm64 · embeddings `nomic-embed-text` (768 d) · LLM `llama3.2` · index 77 chunks · 39 dev / 72 test answerable questions
 <!-- /AUTO:env -->
 
 ## 1. Result in short
@@ -31,7 +31,7 @@ worse than no answer, because a student will play it.
 | **Answer accuracy** | share of needed facts present in the generated answer | Very high, this is what the user sees. But it mixes retrieval and LLM quality, is noisy and slow | **end-to-end control** |
 | MRR@5 | how high the needed chunk is | Medium: shows ranking quality, and the first source is the one users open | secondary |
 | Context precision | share of the 5 chunks that carry a needed fact | Medium: noise distracts small LLMs. The maximum here is about 0.2, since most questions need one chunk of five | watch |
-| Retrieval latency p50 / p95 | delay added before the first token | Medium: an answer takes seconds anyway, so +0.5 s is acceptable | constraint: p95 < 1 s |
+| Retrieval latency p50 / p95 | delay added before the first token | Medium: an answer takes seconds anyway, so a delay below 1 s is acceptable | constraint: p95 < 1 s |
 | Refusal rate on unanswerable questions | honesty when the KB has no answer | High, but depends mostly on the prompt and the LLM | watch, must not collapse |
 | Throughput, cost per question | scaling | Low: one club, dozens of users | not measured |
 
@@ -96,13 +96,13 @@ Each row adds one technique to the previous one. The code is in `chessrag/retrie
 <!-- AUTO:iterations-dev -->
 | Configuration | Evidence Recall@5 | 95% CI | vs baseline | MRR@5 | Context precision | p50, ms | p95, ms |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 baseline | **0.551** | 0.40–0.71 | — | 0.489 | 0.128 | 16 | 28 |
-| 1 + hybrid BM25 | **0.744** | 0.59–0.87 | +35% | 0.574 | 0.169 | 24 | 30 |
-| 2 + notation lookup | **0.795** | 0.67–0.92 | +44% | 0.674 | 0.185 | 22 | 29 |
-| 3a + follow-up, LLM rewrite | **0.872** | 0.77–0.97 | +58% | 0.753 | 0.200 | 18 | 643 |
-| 3b + follow-up, previous question | **0.949** | 0.87–1.00 | +72% | 0.797 | 0.215 | 16 | 24 |
-| 4 + reranker (final) | **0.974** | 0.92–1.00 | +77% | 0.891 | 0.221 | 469 | 770 |
-| ablation: final without BM25 | **1.000** | 1.00–1.00 | +81% | 0.896 | 0.226 | 555 | 766 |
+| 0 baseline | **0.551** | 0.40–0.71 | — | 0.489 | 0.128 | 23 | 33 |
+| 1 + hybrid BM25 | **0.744** | 0.59–0.87 | +35% | 0.574 | 0.169 | 25 | 41 |
+| 2 + notation lookup | **0.795** | 0.67–0.92 | +44% | 0.674 | 0.185 | 23 | 31 |
+| 3a + follow-up, LLM rewrite | **0.872** | 0.77–0.97 | +58% | 0.753 | 0.200 | 20 | 1090 |
+| 3b + follow-up, previous question | **0.949** | 0.87–1.00 | +72% | 0.797 | 0.215 | 20 | 31 |
+| 4 + reranker (final) | **0.974** | 0.92–1.00 | +77% | 0.891 | 0.221 | 647 | 857 |
+| ablation: final without BM25 | **1.000** | 1.00–1.00 | +81% | 0.896 | 0.226 | 717 | 1040 |
 <!-- /AUTO:iterations-dev -->
 
 **Test (held out)**
@@ -110,13 +110,13 @@ Each row adds one technique to the previous one. The code is in `chessrag/retrie
 <!-- AUTO:iterations-test -->
 | Configuration | Evidence Recall@5 | 95% CI | vs baseline | MRR@5 | Context precision | p50, ms | p95, ms |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 baseline | **0.632** | 0.52–0.74 | — | 0.497 | 0.147 | 17 | 30 |
-| 1 + hybrid BM25 | **0.688** | 0.58–0.79 | +9% | 0.548 | 0.158 | 22 | 30 |
-| 2 + notation lookup | **0.757** | 0.65–0.85 | +20% | 0.654 | 0.172 | 22 | 33 |
-| 3a + follow-up, LLM rewrite | **0.868** | 0.78–0.94 | +37% | 0.732 | 0.194 | 20 | 750 |
-| 3b + follow-up, previous question | **0.882** | 0.81–0.95 | +40% | 0.762 | 0.197 | 23 | 31 |
-| 4 + reranker (final) | **0.965** | 0.92–1.00 | +53% | 0.885 | 0.211 | 527 | 1560 |
-| ablation: final without BM25 | **0.951** | 0.90–0.99 | +51% | 0.871 | 0.208 | 576 | 771 |
+| 0 baseline | **0.632** | 0.52–0.74 | — | 0.497 | 0.147 | 19 | 29 |
+| 1 + hybrid BM25 | **0.688** | 0.58–0.79 | +9% | 0.548 | 0.158 | 23 | 41 |
+| 2 + notation lookup | **0.757** | 0.65–0.85 | +20% | 0.654 | 0.172 | 24 | 34 |
+| 3a + follow-up, LLM rewrite | **0.868** | 0.78–0.94 | +37% | 0.739 | 0.194 | 28 | 889 |
+| 3b + follow-up, previous question | **0.882** | 0.81–0.95 | +40% | 0.762 | 0.197 | 26 | 36 |
+| 4 + reranker (final) | **0.965** | 0.92–1.00 | +53% | 0.885 | 0.211 | 797 | 1104 |
+| ablation: final without BM25 | **0.951** | 0.90–0.99 | +51% | 0.871 | 0.208 | 600 | 740 |
 <!-- /AUTO:iterations-test -->
 
 **Evidence Recall@5 by question type, test (number of questions in brackets)**
@@ -158,7 +158,9 @@ Two variants were compared.
 ### Iteration 4 — cross-encoder reranking
 *Hypothesis:* the remaining errors are paraphrases where the right chunk is among the 20 candidates but not in the top 5. A cross-encoder reads the question and
 the chunk together and can order them better. `ms-marco-MiniLM-L-6-v2` runs on the CPU through ONNX. Exact notation matches stay on top.
-*Result:* the best ranking of all iterations, and paraphrases finally improve. The price is about 0.4 s per question, the largest latency cost of the work.
+*Result:* the best ranking of all iterations, and paraphrases finally improve. The price is the largest latency cost of the work:
+median retrieval time grows from about 25 ms to 0.4-0.8 s between runs on a laptop CPU, with p95 around 1.1 s in the latest run. This is slightly above the target and
+still small next to 7-11 s of local answer generation. If latency matters more, iteration 3b without the reranker still gives +40%.
 
 ### Ablation
 After reranking was added, BM25 gives almost nothing: the final system without it is slightly better on dev and slightly worse on test, which
