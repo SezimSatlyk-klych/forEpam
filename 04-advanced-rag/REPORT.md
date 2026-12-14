@@ -151,7 +151,7 @@ Two variants were compared.
 - **3a, LLM rewrite:** `llama3.2` turns the follow-up into a standalone question.
 - **3b, previous question:** if the question points back ("it", "that", "And ...") or is very short, the previous user question is put in front of it.
 
-*Result:* 3b was better on dev (0.95 against 0.90) and needs no LLM call. The small LLM often *answered or replaced* the question:
+*Result:* 3b was better on dev (0.95 against 0.87) and needs no LLM call. The small LLM often *answered or replaced* the question:
 "What time is the Monday tactics session?" after a talk about the Lucena position became "What is the Lucena position?".
 *Decision:* 3b. With a stronger LLM 3a may win, so the switch stays in the code. On test the two variants are close (0.868 and 0.882).
 
