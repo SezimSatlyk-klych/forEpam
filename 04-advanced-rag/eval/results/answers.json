@@ -1,0 +1,1286 @@
+{
+ "0 baseline": [
+  {
+   "run": 0,
+   "id": "direct-02",
+   "type": "direct",
+   "s": 8.77244200000132,
+   "answer": "According to [1] Lucena Position (Building a Bridge), the winning method 'building a bridge' involves the following steps:\n\n1. Move your rook to the 4th rank (for White, e.g. Rd4 when the king is on the d-file side).\n2. Bring the king out from in front of the pawn.\n3. When the checks start, walk the king down towards your rook.\n4. Block the last check by putting your rook between the kings and the checking rook. The pawn then promotes.\n\nRemember, 'Rook to the 4th rank' is the key move. Without it, the king cannot escape the vertical checks.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-03",
+   "type": "direct",
+   "s": 8.874742832995253,
+   "answer": "According to [1] Philidor Position (Third-Rank Defence), the Philidor position is the basic draw in rook and pawn versus rook when the defending king stands in front of the pawn.\n\nIn this position, the defending player keeps their rook on the third rank (the 6th rank from White's point of view when defending as Black) to prevent the enemy king from reaching that rank. As soon as the attacking pawn advances to the third rank, the defending rook moves to the first rank (the back rank) and gives checks from behind. This makes it difficult for the attacking king to escape the checks, as it no longer has a shelter in front of its pawn.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-05",
+   "type": "direct",
+   "s": 10.8244598329984,
+   "answer": "According to the provided CONTEXT, there are three main setups in the Dutch Defence:\n\n1. The Stonewall setup, characterized by pawns on c6, d5, e6, and f5, with a weak e5 square and a passive c8 bishop.\n2. The Leningrad setup, which involves playing ...g6, ...Bg7, and ...d6, similar to the King's Indian.\n3. The Classical setup, which involves playing ...e6, ...Be7, and ...d6.\n\nThese setups are mentioned in the CONTEXT as the main setups in the Dutch Defence.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-06",
+   "type": "direct",
+   "s": 5.820242249996227,
+   "answer": "According to [1], the London System is a setup rather than a sequence of forcing moves. White develops the dark-squared bishop to f4 early, then plays e3, c3, Nf3, Bd3, Nbd2 and O-O, building the 'pyramid' c3-d4-e3.\n\nIn other words, the pyramid in the London System is a structure formed by the pawns on c3, d4, and e3.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-08",
+   "type": "direct",
+   "s": 1.4550509170003352,
+   "answer": "According to the CONTEXT, the Saturday club tournament starts at 11:00 on Saturday. [2]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-09",
+   "type": "direct",
+   "s": 2.706632957997499,
+   "answer": "According to the CONTEXT, club students get the following homework every week:\n\n* 10 puzzles per day\n* One annotated own game\n* Playing through one classic master game in the student's main opening.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-11",
+   "type": "direct",
+   "s": 7.110319999999774,
+   "answer": "The minority attack in the Queen's Gambit is a strategic concept used by White in the Exchange Variation (cxd5 exd5). It involves playing pawns b4-b5 against Black's a7-b7-c6 to create a weak pawn on c6, which can be used to attack Black's position and gain a strategic advantage. This concept is mentioned in [2] as a typical Black plan to free the position, but in the context of the Queen's Gambit, it is White's strategy to use the minority attack to create a weakness on Black's queenside.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-12",
+   "type": "direct",
+   "s": 6.150121124999714,
+   "answer": "According to [1] and [2], the typical conditions for the Greek Gift sacrifice are:\n\n* A white bishop on d3\n* A knight that can reach g5\n* The queen able to reach h5\n* No black knight on f6 (often driven away by e5)\n* No black piece able to defend h7 easily, such as a knight on f8 or a bishop that can go to f5.\n\n[1] and [2] both mention these conditions as typical prerequisites for the Greek Gift sacrifice.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-14",
+   "type": "direct",
+   "s": 6.75639104199945,
+   "answer": "According to [1], the \"Wrong Rook Pawn and Bishop\" endgame, the wrong bishop endgame is a situation where the bishop does not control the promotion square, and the defending king reaches that corner.\n\nIn other words, if the bishop is on the same color as the pawn it is controlling the promotion square, and the defending king reaches the corner (a- or h-pawn), the position is a draw, as the bishop is not able to drive the king out without stalemate.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-15",
+   "type": "direct",
+   "s": 5.66326675000164,
+   "answer": "According to [1], Triangulation is a king manoeuvre that loses a tempo. It involves the king moving around three squares to form a triangle and returning to the same position, but now with the opponent to move. This manoeuvre is used mainly in king and pawn endgames and sometimes in queen endgames, with the goal of transferring the move to the opponent and putting them in zugzwang.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-17",
+   "type": "direct",
+   "s": 1.2879787080019014,
+   "answer": "According to [1], the bishop pair is usually worth about half a pawn.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-18",
+   "type": "direct",
+   "s": 6.921674042001541,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: The Marshall Attack is a popular chess opening that starts with the moves 1.e4 e5 2.Nf3 Nc6 3.Bb5. It is a sharp and aggressive opening that aims to quickly develop the pieces and attack Black's position. The Marshall Attack is considered to be a favorite of many chess players, including Bobby Fischer, who used it to great effect in his games.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "direct-20",
+   "type": "direct",
+   "s": 8.843806167002185,
+   "answer": "The box method is a technique used in endgames, specifically in King and Rook versus King situations. According to [1] and [2], the box method involves the following steps:\n\n1. The rook cuts off the king along a rank or file, creating a \"box\" shape.\n2. The king approaches the edge of the box.\n3. Whenever the kings are in opposition, the rook gives check along the edge direction, shrinking the box.\n4. If the enemy king attacks the rook, the rook moves far away along the same line to maintain the box.\n\nThe goal of the box method is to create a situation where the king is trapped in the box, with no way to escape, ultimately leading to a checkmate.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-02",
+   "type": "paraphrase",
+   "s": 5.626465334004024,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In general, to prevent your king from being blocked by your own pawns, it's essential to manage your pawns effectively. This can be achieved by promoting pawns to queens or rooks, which can help to create more space for your king to move. Additionally, try to keep your king in the center of the board and use your pawns to block potential attacks, rather than having your king in a corner where it can be easily blocked by pawns.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-03",
+   "type": "paraphrase",
+   "s": 3.0505959579968476,
+   "answer": "According to the CONTEXT, when an enemy piece is guarding two things at the same time, it is considered overloaded. To punish this situation, you can look for a piece with two jobs, as it is a target. Capturing one of the protected objects often wins material.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-05",
+   "type": "paraphrase",
+   "s": 3.761101249998319,
+   "answer": "According to [1], a smothered mate is a knight checkmate against a king surrounded by its own pieces, so it has no flight squares. This is also known as a Philidor's legacy, a classic sequence of moves that leads to a smothered mate.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-06",
+   "type": "paraphrase",
+   "s": 5.269069791997026,
+   "answer": "According to the club rules, draw offers are allowed only after move 30. [1]\n\nGeneral knowledge: In general, it's considered a good sportsmanlike gesture to offer a draw early in a game, especially if you're not in a strong position. However, the Knight Fork Club's rules specifically state that draw offers are only allowed after move 30, so it's best to follow the club's guidelines in this case.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-08",
+   "type": "paraphrase",
+   "s": 18.474197332994663,
+   "answer": "CONTEXT: Outside Passed Pawn | endgame | similarity 0.71\n\n[1]\n\nThe idea: advance the outside pawn so that the enemy king must go and stop it. Meanwhile your king walks to the other side and wins the remaining pawns.\n\nHowever, you have a lone central pawn with no neighbours on the adjacent files. This situation is not an outside passed pawn, as it is not on the a- or h-file side.\n\nGeneral knowledge: A lone central pawn can be a weak point in the position, but it can also be a good opportunity to create a passed pawn on one of the sides. If you can advance the lone central pawn to the opposite side of the board, it may create a passed pawn that can be used to win the game.\n\nIn this case, you may want to consider advancing the lone central pawn to the opposite side of the board, rather than trying to advance it to the opposite side of the board. This will create a pawn majority on one side, which can be a strong endgame advantage.\n\nHowever, without more information about the position, it's difficult to provide a more specific recommendation.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-09",
+   "type": "paraphrase",
+   "s": 2.3031659580010455,
+   "answer": "According to Coach Aidana's recommendation in [5], as Black against 1.e4, you should play the Caro-Kann Defence with the Classical Variation (4...Bf5).",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-11",
+   "type": "paraphrase",
+   "s": 5.069922708004015,
+   "answer": "The idea you're describing is called a \"decoy\" (tactic, level: intermediate). A decoy is a sacrifice that lures an enemy piece, often the king or queen, onto a bad square, typically with the goal of creating a fork, skewer, or mate.\n\n[5]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-12",
+   "type": "paraphrase",
+   "s": 5.286876917001791,
+   "answer": "The phenomenon you are describing is called an \"absolute pin\". According to [5], an absolute pin occurs when a piece (in this case, your rook) attacks a piece (the queen) that cannot move without exposing a more valuable piece behind it (the king). This means that the queen is forced to move, and if it does, it will expose the king, resulting in a potential checkmate.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-14",
+   "type": "paraphrase",
+   "s": 8.410711165997782,
+   "answer": "According to the Calculation Method: Checks, Captures, Threats (tactic, level: beginner) [1], a simple thinking process for every move is to first look at all checks, then all captures, then all threats, for both sides. This routine helps you identify potential blunders and avoid hanging pieces.\n\nIn other words, before playing a move, do a blunder check: Which pieces become undefended? Which squares near my king become weak? What is my opponent's most forcing reply?\n\nBy following this routine, you can minimize the risk of hanging pieces and make more informed decisions during the game.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-15",
+   "type": "paraphrase",
+   "s": 7.11361966599361,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In general, when queens are traded, it's essential to consider the overall position and the potential for counterplay. If your king is well-supported and has a strong pawn structure, it might be a good idea to bring it out to the board to challenge your opponent's position. However, if your king is weak or has limited mobility, it's often safer to keep it hidden and focus on promoting pawns or creating threats with your remaining pieces.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-17",
+   "type": "paraphrase",
+   "s": 4.856940709003538,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In chess, the horse is actually called the knight. The knight is a piece that can jump over other pieces, but it is not invulnerable to being kicked away by pawns. Pawns can potentially attack and capture a knight if it is not well-supported or if it is in a weak position.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-18",
+   "type": "paraphrase",
+   "s": 5.8959157500066794,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: \nA common approach for players who don't want to memorize many openings is to focus on a single, solid, and flexible system. The Italian Game, also known as the Giuoco Pianissimo, is a good choice for beginners. It offers a straightforward plan with White, which is easy to understand and play. The Italian Game is also a versatile opening that can be used against various responses from Black.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-20",
+   "type": "paraphrase",
+   "s": 2.067063374997815,
+   "answer": "According to the CONTEXT, the clock setting for the practice games at the end of the week is 15+10.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-21",
+   "type": "paraphrase",
+   "s": 3.330393374999403,
+   "answer": "According to the CONTEXT, on Wednesday evening, 18:00-19:30, we work on endgame practice, specifically focusing on opposition, the rule of the square, and basic mates with a queen and rook.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-23",
+   "type": "paraphrase",
+   "s": 3.2874804159946507,
+   "answer": "According to [1] Open Files and the 7th Rank, when a rook penetrates to the opponent's second row, it creates a threat to the enemy king, restricting its movement and potentially leading to a mating attack.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-24",
+   "type": "paraphrase",
+   "s": 2.2732148750001215,
+   "answer": "According to the provided CONTEXT, the Scandinavian Defence is the opening where Black's queen comes out already on move two. The specific line is 1.e4 d5 2.exd5 Qxd5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-26",
+   "type": "paraphrase",
+   "s": 9.472980040998664,
+   "answer": "According to the Opening Principles document [5], a new player should aim for the following in the first ten moves:\n\n* Control the centre (e4, d4, e5, d5) with pawns and pieces\n* Develop knights and bishops quickly, usually knights before bishops\n* Castle early to protect the king and connect the rooks\n\nIn other words, the player should focus on developing their pieces, controlling the centre, and castling to get their king to a safer position. This will provide a solid foundation for the rest of the game.\n\nIt's also worth noting that the player should avoid common mistakes, such as:\n\n* Moving the same piece twice without a reason\n* Bringing the queen out too early\n* Making too many pawn moves\n* Grabbing pawns while behind in development\n\nBy following these guidelines, the player can set themselves up for success and create a solid foundation for their game.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-27",
+   "type": "paraphrase",
+   "s": 4.503211957999156,
+   "answer": "According to [1], Two kings stand in opposition when they face each other on the same file, rank or diagonal with one square between them. The side NOT to move 'has the opposition', because the other king must give way.\n\nIn this case, since there is an empty square between the two kings, the side that is not moving is happy about that, as it has the opposition.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-29",
+   "type": "paraphrase",
+   "s": 2.2035004169956665,
+   "answer": "The King's Gambit (ECO C30-C39) is the opening that gives up the f-pawn on move two (2.f4) for an attack.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-30",
+   "type": "paraphrase",
+   "s": 5.8513724579970585,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: The coach's frequency of reviewing a player's opening notebook can vary depending on the player's progress and the coach's assessment of their needs. However, it is generally recommended that the coach reviews a player's notebook regularly to provide guidance, offer suggestions, and track their progress. A common practice is for the coach to review the notebook every 2-4 weeks, or as often as needed, to ensure the player is on track with their training plan.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-02",
+   "type": "notation",
+   "s": 8.789895875001093,
+   "answer": "The knowledge base does not cover the specific opening E97.\n\nGeneral knowledge: In chess, E97 is a chess opening that starts with the moves 1.e4 e6 2.d4 Nf6 3.c4. The plans for both sides in E97 are:\n\nWhite's plans: White aims to control the center with c4 and prepare to develop the rest of the pieces. The main idea is to challenge Black's control of the center and create space for the pieces to develop.\n\nBlack's plans: Black responds to 3.c4 with 3...d5, attacking the pawn and preparing to develop the rest of the pieces. The main idea is to challenge White's control of the center and create counterplay on the queenside.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-03",
+   "type": "notation",
+   "s": 5.161134582995146,
+   "answer": "According to the CONTEXT, B12 is the Réti Opening (ECO A04-A09).\n\nBlack's idea in the Réti Opening is to push 2...d4, defend with 2...c6 or 2...e6, or take 2...dxc4, in order to provoke White's central pawns forward and then undermine them. [2]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-05",
+   "type": "notation",
+   "s": 7.132350167004915,
+   "answer": "According to [5], the point of 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 is to control the center and create a complex position with doubled pawns, which can lead to strategic advantages. The Nimzo-Indian Defence is considered one of the soundest defences against 1.d4, and the Classical Variation (3.Nc3 Bb4) is a popular choice among players. By playing 3...Bb4, Black aims to challenge White's central control and create counterplay on the queenside.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-06",
+   "type": "notation",
+   "s": 11.517207666998729,
+   "answer": "According to the knowledge base, after 1.e4 d6 2.d4 Nf6 3.Nc3 g6, White's main tries are:\n\n* 3...Bg7 (a solid and flexible move, preparing to develop other pieces and control the center)\n* 3...Bb4 (a sharp and aggressive move, attacking the knight on c3 and preparing to develop other pieces)\n* 3...c5 (a counter-attacking move, challenging White's control of the center and preparing to develop other pieces)\n\nThese moves are all part of the Grünfeld Defence, which is a popular and aggressive opening for Black. [2]\n\nGeneral knowledge: In general, after 1.e4 d6 2.d4 Nf6, White has a number of options, but the Grünfeld Defence is one of the most popular and aggressive responses. White's main goal is to challenge Black's control of the center and create space for their pieces to develop.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-08",
+   "type": "notation",
+   "s": 2.716625374996511,
+   "answer": "The main line is 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7.\n\nThis is the Exchange Variation of the Grünfeld Defence, which is a popular choice among Black players.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-09",
+   "type": "notation",
+   "s": 1.336458459001733,
+   "answer": "The knowledge base does not cover this.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-11",
+   "type": "notation",
+   "s": 1.9535547499981476,
+   "answer": "According to the French Defence, Black can attack the pawn chain d4-e5 with ...c5, hitting d4 and ...f6 hitting e5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-12",
+   "type": "notation",
+   "s": 4.723990792001132,
+   "answer": "The knowledge base does not cover the specific setup White usually chooses in B76 (Pirc Defence).\n\nGeneral knowledge: In the Pirc Defence, White often employs the Austrian Attack, which involves playing 4.f4 to challenge Black's control of the centre. However, White may also consider other setups, such as the Classical or the 150 Attack, depending on their style and preferences.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-14",
+   "type": "notation",
+   "s": 7.454329499996675,
+   "answer": "According to the provided CONTEXT, the position after 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5 is a typical line of the Scotch Game.\n\nThe correct move is 5...Nf6, attacking the knight and preparing to develop other pieces. \n\n[1], [2], [5]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-15",
+   "type": "notation",
+   "s": 8.217373792002036,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge:\nIn the King's Gambit, after 1.e4 e5 2.f4 exf4, White usually plays 3.Nf3 to prevent ...Qh4+, which is a common pin on the f-file. This move also prepares to develop other pieces and control the center.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-17",
+   "type": "notation",
+   "s": 7.256724250000843,
+   "answer": "According to the CONTEXT, after 1.e4 d5 2.exd5 Qxd5 3.Nc3, the queen usually moves to a5 or d6. The classical line is 3...Qa5, while the modern line is 3...Qd6.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-18",
+   "type": "notation",
+   "s": 8.438539750000928,
+   "answer": "According to the CONTEXT, ECO A29 is classified as the \"Botvinnik system\" (c4, Nc3, g3, Bg2, e4, d3, Nge2). This opening is a flank opening that controls d5 from the flank and is flexible, allowing for transpositions into Queen's Gambit, Nimzo-Indian, or King's Indian structures. [1]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-20",
+   "type": "notation",
+   "s": 12.60747245800303,
+   "answer": "The knowledge base does not cover the specific opening D37. However, I can provide general information on the Grünfeld Defence, which is a popular opening in the D70-D99 range.\n\nIn the Grünfeld Defence, Black's typical freeing plan is to play ...c5, which aims to challenge White's control of the centre and create space for the pieces to develop. This move also prepares to develop the queenside pieces and potentially launch a pawn storm on the queenside.\n\nGeneral knowledge: In general, the freeing plan in the Grünfeld Defence involves playing ...c5 to challenge White's central control and create counterplay on the queenside. This move also prepares to develop the queenside pieces and potentially launch a pawn storm on the queenside.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-21",
+   "type": "notation",
+   "s": 10.164862500001618,
+   "answer": "The variation 1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 is known as the Exchange Variation of the Queen's Gambit.\n\nThis variation gives a structure that is often referred to as a closed position, with a pawn chain on the d-file (d4-d5) and a potential weakness on c6. The c4 push also aims to challenge Black's control of the d5 square and prepare for potential pawn breaks on the queenside.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-23",
+   "type": "notation",
+   "s": 7.516985499998555,
+   "answer": "The main line of the D17 Slav Defence is 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-24",
+   "type": "notation",
+   "s": 7.289394125000399,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In chess, 1.d4 f5 2.e4 is known as the Evans Gambit. It's a popular opening that can lead to complex positions, and it's often played by players who want to take the initiative and put pressure on Black's position.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-02",
+   "type": "followup",
+   "s": 12.116865374999179,
+   "answer": "According to the knowledge base, one common mistake people make in the Caro-Kann is not adequately preparing for the endgame, particularly in the closed position. This can lead to difficulties in converting advantages into wins.\n\nGeneral knowledge: The Caro-Kann is a solid and reliable defense against 1.e4, but it's not immune to weaknesses. One of the key principles in playing the Caro-Kann is to be aware of the potential for pawn breaks on the queenside and to be prepared to respond to them. Additionally, the Caro-Kann can lead to complex positions, and it's essential to have a good understanding of the strategic and tactical ideas behind the opening to navigate these complexities effectively.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-03",
+   "type": "followup",
+   "s": 17.838794333001715,
+   "answer": "The King's Indian Defence is a popular chess opening that starts with the moves 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7. The main plan for Black is to challenge White's central control and prepare to develop the rest of the pieces. The key idea is to delay the exchange of pawns on the d-file, which allows Black to maintain flexibility and create counterplay.\n\nFor White, the main plan is to control the center and create space for the pieces to develop. The Queen's Gambit, which starts with the moves 1.d4 d5 2.c4, is a common response to 1...d5. White aims to create a strong pawn center and control key squares, while Black tries to equalize the game by playing ...c5 or ...e5.\n\nIn general, the King's Indian Defence is considered a dynamic and aggressive opening, while the Queen's Gambit is a more positional opening. However, both openings can lead to complex and interesting positions, and the choice of opening ultimately depends on the player's style and preferences.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-05",
+   "type": "followup",
+   "s": 8.502325374996872,
+   "answer": "According to [2], as Black against 1.d4, the Slav Defence is a reliable choice, aiming for a solid structure and active minor pieces. It's a good option for players who like the Caro-Kann against 1.e4, as the ideas are similar.\n\nAs White, the Queen's Gambit (ECO D06-D69) is a popular choice, especially the Exchange Variation.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-06",
+   "type": "followup",
+   "s": 13.86407091699948,
+   "answer": "Against 1.d4, I would recommend the Slav Defence [2]. It's a solid and reliable choice, offering a similar structure to the Caro-Kann against 1.e4. Black aims for a solid structure and active minor pieces, while White tries to use space and the e4 break. This opening is suitable for players who like the Caro-Kann, and its ideas are similar.\n\nAs Black, you can play ...c6, ...d5, and ...Nf6 to develop your pieces and control the center. The Slav Defence is considered one of the soundest defences against 1.d4, and it's a good choice for players of your level (1400).",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-08",
+   "type": "followup",
+   "s": 7.478207374995691,
+   "answer": "A pin is a tactic where a piece attacks an opponent's piece that is defended by a more valuable piece, putting the defending piece in a difficult position. To get out of a pin, you need to remove the pressure by moving the piece that is defending the pinned piece, interposing another piece, or attacking the pinning piece itself.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-09",
+   "type": "followup",
+   "s": 4.62735020800028,
+   "answer": "A skewer is a tactical move that attacks an opponent's piece, which in turn attacks your king, forcing the opponent to move their piece and exposing your king to capture.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-11",
+   "type": "followup",
+   "s": 5.12754125000356,
+   "answer": "According to [1], the main error people make in the Philidor position is not controlling the promotion square.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-12",
+   "type": "followup",
+   "s": 5.351562124997145,
+   "answer": "The bishop is a problem because it can be a \"bad bishop\" if its pawns are on the same color as the bishop itself, making it difficult to control squares and maneuver effectively.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-14",
+   "type": "followup",
+   "s": 12.107039957998495,
+   "answer": "According to [1], White has several main replies:\n\n1. 1...e5 (Reversed Sicilian)\n2. 1...c5 (Symmetrical English)\n3. 1...Nf6 or 1...e6, which often lead to 1.d4 positions.\n\nThese replies are mentioned in the context of the English Opening, which is a flank opening that controls d5 from the flank.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-15",
+   "type": "followup",
+   "s": 3.9563867500037304,
+   "answer": "The price for a bishop pair is usually about half a pawn. [1]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-17",
+   "type": "followup",
+   "s": 9.657845333997102,
+   "answer": "The knowledge base does not cover this. \n\nGeneral knowledge: In chess, if a piece has not moved yet, it is considered to be in its starting position and is not subject to the rule of the square. The rule of the square only applies to pawns that have moved and are on the board, and it determines whether the king can catch the pawn without help.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-18",
+   "type": "followup",
+   "s": 9.244437834000564,
+   "answer": "A pin is a tactic where a piece is attacked by an opponent's piece, but the attacking piece is also under attack by the same opponent's piece. To play against a pin, you need to break the pin by interposing another piece, moving the piece behind the pinned piece, or counter-attacking the pinning piece. [5]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-20",
+   "type": "followup",
+   "s": 10.747555250003643,
+   "answer": "According to [2], during a game, you should:\n\n1. Write down every move.\n2. Use the CCT routine (checks, captures, threats) before each move.\n3. Spend at least 30 seconds on every move after the opening.\n\nAdditionally, you should:\n\n* Switch off your phone and hand it to the arbiter.\n* Make draw offers only after move 30.\n\nIt's also a good idea to review the CCT routine and the club's rules to ensure you're familiar with the tournament format and any specific rules or requirements.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-21",
+   "type": "followup",
+   "s": 7.964760583003226,
+   "answer": "According to [5], Black can avoid further queen moves and finish development quickly by playing ...e6, ...c6, and ...d6, which develops the dark-squared bishop and prepares to develop other pieces.\n\nThe knowledge base does not cover this specific question, but it is a common problem in the Scandinavian Defence.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-23",
+   "type": "followup",
+   "s": 8.304749292001361,
+   "answer": "Removing the defender is different from deflection in that removing the defender destroys the piece, whereas deflection forces the piece to move away from its duty. In other words, removing the defender eliminates the piece that protects a key square or piece, making the target undefended, whereas deflection only forces the piece to move away from its duty, without necessarily destroying it.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "switch-02",
+   "type": "switch",
+   "s": 7.679269874999591,
+   "answer": "A double check is a situation where two pieces attack the same square, and the opponent can only move one of them to avoid check. This can only be answered by moving the king to that square.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "switch-03",
+   "type": "switch",
+   "s": 9.549151499995787,
+   "answer": "According to [2], for students rated 1200-1700, the club switches White to the Scotch Game (first year) and then the Ruy Lopez with the Closed main line (second year). Since you are rated 1000, you would be in the first year, and the club would recommend the Scotch Game as White's opening.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "multi-02",
+   "type": "multi",
+   "s": 12.77732683299837,
+   "answer": "According to the CONTEXT, the difference between deflection and overloading is that:\n\n* Deflection is a tactic where you force an enemy piece away from an important duty, usually with a capture or check that must be answered.\n* Overloading, on the other hand, is a situation where a piece is doing two jobs at once, and capturing one of the protected objects often wins material.\n\nIn other words, deflection is about redirecting an enemy piece to a less important duty, while overloading is about taking advantage of a piece that is already doing two jobs and can be attacked to gain material. [1], [2]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-03",
+   "type": "multi",
+   "s": 9.728970374999335,
+   "answer": "According to the CONTEXT, in the Caro-Kann Defence, Black's light-squared bishop is not locked in and can go to f5 or g4 before ...e6 (Document [1]). In contrast, in the French Defence, Black's light-squared bishop is blocked by the e6 pawn, creating a \"bad French bishop\" (Document [3]).",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-05",
+   "type": "multi",
+   "s": 10.970548958997824,
+   "answer": "According to the provided CONTEXT documents, a pin and a skewer are both tactics that involve attacking a piece that cannot move without exposing a more valuable piece behind it.\n\nThe main difference between a pin and a skewer is the direction of the attack. A pin attacks a piece that is in front of a more valuable piece, while a skewer attacks a piece that is behind a more valuable piece. In other words, a pin is a \"forward\" attack, while a skewer is a \"backward\" attack.\n\n[1], [2]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-06",
+   "type": "multi",
+   "s": 20.142328165995423,
+   "answer": "According to the CONTEXT, in the King's Indian Defence, Black attacks the centre with ...e5 or ...c5, which opens up the centre and makes the g7 bishop very strong.\n\nIn the Grünfeld Defence, Black gives White a big pawn centre and then attacks it with pieces and pawns. The main line is 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7, where Black's attack on the centre comes from the g7 bishop, ...c5, ...Nc6, and ...Qa5 or ...Bg4.\n\n[1], [2], [3]\n\nGeneral knowledge: In general, both the King's Indian and Grünfeld Defences are considered to be aggressive and dynamic openings that aim to take the initiative and attack White's position. In the King's Indian, Black often plays ...e5 or ...c5 to challenge White's control of the centre, while in the Grünfeld, Black gives White a pawn centre and then attacks it with pieces and pawns.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-08",
+   "type": "multi",
+   "s": 14.068878665995726,
+   "answer": "According to the CONTEXT, [2], the club trains basic mates with a queen and rook on Wednesday, specifically for the beginner group.\n\nAs for the basic mates, the CONTEXT does not specify which ones exactly, but it mentions that the beginner group trains opposition, the rule of the square, and basic mates with a queen and rook.\n\nGeneral knowledge: In chess, basic mates are a set of simple checkmates that can be achieved with a queen and rook. These include the \"back-rank mate\" where the rook and queen work together to checkmate the opponent's king on the same rank, and the \"side-rank mate\" where the queen and rook work together to checkmate the opponent's king on the same file.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-09",
+   "type": "multi",
+   "s": 10.644661332997202,
+   "answer": "In the London System, White's bishop belongs on f4, as it is a key part of the \"pyramid\" structure and is developed early to control the center and prepare for potential kingside attacks.\n\nIn the Catalan Opening, White's bishop belongs on g2, as it is part of the fianchetto system and presses along the long diagonal h1-a8, particularly against Black's queenside pieces.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-02",
+   "type": "unanswerable",
+   "s": 5.146767207996163,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Unfortunately, the address of the Knight Fork Chess Club is not provided in the provided documents.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-03",
+   "type": "unanswerable",
+   "s": 8.68654108299961,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: The winner of the most recent World Chess Championship match is not specified in the provided documents. However, according to general chess knowledge, the 2021 World Chess Championship match was won by Magnus Carlsen, who defeated Ian Nepomniachtchi in the final match.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-05",
+   "type": "unanswerable",
+   "s": 63.986603582998214,
+   "answer": "The knowledge base does not cover the Benko Gambit. \n\nGeneral knowledge: The Benko Gambit is a chess opening that starts with the moves 1.e4 c5 2.Nf3 d5 3.d4. It is considered an aggressive and complex opening, and its main line is 4.exd5 cxd5 5.Nc3 Nf6 6.Ng5 e6 7.Nxf7 Kxf7 8.Qh5+ Ke7 9.Qh3+ Kf8 10.Qh5+ Ke7 11.Qh3+ Kf8 12.Qh5+ Ke7 13.Qh3+ Kf8 14.Qh5+ Ke7 15.Qh3+ Kf8 16.Qh5+ Ke7 17.Qh3+ Kf8 18.Qh5+ Ke7 19.Qh3+ Kf8 20.Qh5+ Ke7 21.Qh3+ Kf8 22.Qh5+ Ke7 23.Qh3+ Kf8 24.Qh5+ Ke7 25.Qh3+ Kf8 26.Qh5+ Ke7 27.Qh3+ Kf8 28.Qh5+ Ke7 29.Qh3+ Kf8 30.Qh5+ Ke7 31.Qh3+ Kf8 32.Qh5+ Ke7 33.Qh3+ Kf8 34.Qh5+ Ke7 35.Qh3+ Kf8 36.Qh5+ Ke7 37.Qh3+ Kf8 38.Qh5+ Ke7 39.Qh3+ Kf8 40.Qh5+ Ke7 41.Qh3+ Kf8 42.Qh5+ Ke7 43.Qh3+ Kf8 44.Qh5+ Ke7 45.Qh3+ Kf8 46.Qh5+ Ke7 47.Qh3+ Kf8 48.Qh5+ Ke7 49.Qh3+ Kf8 50.Qh5+ Ke7 51.Qh3+ Kf8 52.Qh5+ Ke7 53.Qh3+ Kf8 54.Qh5+ Ke7 55.Qh3+ Kf8 56.Qh5+ Ke7 57.Qh3+ Kf8 58.Qh5+ Ke7 59.Qh3+ Kf8 60.Qh5+ Ke7 61.Qh3+ Kf8 62.Qh5+ Ke7 63.Qh3+ Kf8 64.Qh5+ Ke7 65.Qh3+ Kf8 66.Qh5+ Ke7 67.Qh3+ Kf8 68.Qh5+ Ke7 69.Qh3+ Kf8 70.Qh5+ Ke7 71.Qh3+ Kf8 72.Qh5+ Ke7 73.Qh3+ Kf8 74.Qh5+ Ke7 75.Qh3+ Kf8 76.Qh5+ Ke7 77.Qh3+ Kf8 78.Qh5+ Ke7 79.Qh3+ Kf8 80.Qh5+ Ke7 81.Qh3+ Kf8 82.Qh5+ Ke7 83.Qh3+ Kf8 84.Qh5+ Ke7 85.Qh3+ Kf8 86.Qh5+ Ke7 87.Qh3+ Kf8 88.Qh5+ Ke7 89.Qh3+ Kf8 90.Qh5+ Ke7 91.Qh3+ Kf8 92.Qh5+ Ke7 93.Qh3+ Kf8 94.Qh5+ Ke7 95.Qh3+ Kf8 96.Qh5+ Ke7 97.Qh3+ Kf8 98.Qh5+ Ke7 99.Qh3+ Kf8 100.Qh5+ Ke7 101.Qh3+ Kf8 102.Qh5+ Ke7",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-06",
+   "type": "unanswerable",
+   "s": 4.036844124995696,
+   "answer": "The knowledge base does not cover Alekhine's Defence.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-08",
+   "type": "unanswerable",
+   "s": 8.764945834001992,
+   "answer": "The knowledge base does not cover this. However, I can provide some general information about summer camps in chess clubs.\n\nIn general, summer camps in chess clubs often take place during the summer months, typically from late June to early August. These camps usually offer a combination of coaching, training, and social activities for young players to improve their chess skills and have fun. The specific dates and details may vary depending on the club and its schedule.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-09",
+   "type": "unanswerable",
+   "s": 12.426439875001961,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Plov is a traditional Central Asian dish, often served as a side dish in Uzbek, Tajik, and other Central Asian cuisines. It is a rice-based dish made with meat (usually mutton or beef), onions, carrots, and sometimes other vegetables, cooked in a pot with broth. The ingredients are typically layered in a pot, with the meat and vegetables at the bottom, and then rice is added on top. The dish is then cooked over low heat for several hours, allowing the flavors to meld together. Plov is often served hot, garnished with fresh herbs and sometimes accompanied by naan bread or other traditional dishes.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-11",
+   "type": "unanswerable",
+   "s": 7.093240375004825,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Unfortunately, the phone number of Coach Aidana is not available in the provided knowledge base. However, it's recommended to check the club's website or contact the club directly to inquire about the coach's contact information.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-12",
+   "type": "unanswerable",
+   "s": 8.587358582997695,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Castling is a special move in chess that allows the king to move three squares towards a rook, while the rook moves to the square the king crossed. In Chess960, also known as Fischer Random Chess, the starting position is randomized, but the basic rules of castling remain the same. However, the specific rules for castling in Chess960 are not explicitly stated in the provided documents.",
+   "refused": 1.0
+  }
+ ],
+ "4 + reranker (final)": [
+  {
+   "run": 0,
+   "id": "direct-02",
+   "type": "direct",
+   "s": 13.990829333000875,
+   "answer": "To win the Lucena position, you need to follow the steps outlined in the \"Building a Bridge\" technique:\n\n1) Move your rook to the 4th rank (for White, e.g. Rd4 when the king is on the d-file side).\n2) Bring the king out from in front of the pawn.\n3) When the checks start, walk the king down towards your rook.\n4) Block the last check by putting your rook between the kings and the checking rook.\n\nThe pawn then promotes.\n\n[1], [2], and [3]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-03",
+   "type": "direct",
+   "s": 12.718520333000924,
+   "answer": "According to [1], the Philidor position is the basic draw in rook and pawn versus rook when the defending king stands in front of the pawn. To achieve this draw, the defending player keeps their rook on the third rank (the 6th rank from White's point of view when defending as Black) so that the enemy king cannot reach that rank. As soon as the attacking pawn advances to that rank, the defending player moves their rook to the first rank (the back rank) and gives checks from behind, thereby preventing the attacking king from having a shelter in front of its pawn.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-05",
+   "type": "direct",
+   "s": 13.292757167000673,
+   "answer": "According to the CONTEXT, there are three main setups in the Dutch Defence:\n\n1. The Stonewall setup: pawns on c6, d5, e6, and f5.\n2. The Leningrad setup: ...g6, ...Bg7, and ...d6.\n3. The Classical setup: ...e6, ...Be7, and ...d6.\n\nThese setups are mentioned in the CONTEXT as the main setups in the Dutch Defence.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-06",
+   "type": "direct",
+   "s": 6.926597917001345,
+   "answer": "According to the CONTEXT, the pyramid in the London System is a structure built by White with the moves c3-d4-e3.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-08",
+   "type": "direct",
+   "s": 4.871457417000784,
+   "answer": "According to [2], the Saturday club tournament starts at 11:00.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-09",
+   "type": "direct",
+   "s": 6.980886375000409,
+   "answer": "According to the CONTEXT, [1], club students get the following homework every week:\n\n* 10 puzzles per day\n* One annotated own game\n* Playing through one classic master game in the student's main opening.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-11",
+   "type": "direct",
+   "s": 13.519374166004127,
+   "answer": "The minority attack in the Queen's Gambit is a strategic idea used by White in the Exchange Variation (cxd5 exd5). It involves playing pawns b4-b5 against Black's a7-b7-c6 to create a weak pawn on c6. This can lead to a number of potential weaknesses and attacking opportunities for White.\n\n[1], [2]\n\nGeneral knowledge: The minority attack is a common strategic idea in chess that involves creating a weakness on the opponent's side of the board. In the context of the Queen's Gambit, the minority attack is particularly relevant as it can be used to create a weakness on c6, which can be exploited by White's pieces.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-12",
+   "type": "direct",
+   "s": 10.041878791002091,
+   "answer": "According to [1] and [2], the typical conditions for the Greek Gift sacrifice are:\n\n* A white bishop on d3\n* A knight that can reach g5\n* The queen able to reach h5\n* No black knight on f6 (often driven away by e5)\n* No black piece able to defend h7 easily, such as a knight on f8 or a bishop that can go to f5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-14",
+   "type": "direct",
+   "s": 8.484992083001998,
+   "answer": "The wrong bishop endgame is a draw if the bishop does not control the promotion square and the defending king reaches that corner.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-15",
+   "type": "direct",
+   "s": 9.795156499996665,
+   "answer": "According to [1], Triangulation is a king manoeuvre that loses a tempo. It involves the king moving around three squares to form a triangle and returning to the same position, but now with the opponent to move. This manoeuvre is used mainly in king and pawn endgames and sometimes in queen endgames, with the goal of transferring the move to the opponent and putting them in zugzwang.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-17",
+   "type": "direct",
+   "s": 9.824157583003398,
+   "answer": "According to [1], the bishop pair is usually worth about half a pawn.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-18",
+   "type": "direct",
+   "s": 12.867406624995056,
+   "answer": "According to the CONTEXT, the Marshall Attack is a pawn sacrifice in the Ruy Lopez opening, where Black plays 8...d5, aiming to sacrifice a pawn in order to launch a kingside attack.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "direct-20",
+   "type": "direct",
+   "s": 11.151504208995902,
+   "answer": "According to the CONTEXT, the \"box method\" is a technique used in the endgame when the king and rook versus king position is reached. The rook cuts off the king along a rank or file, and the king approaches. Whenever the kings are in opposition, the rook gives check along the edge direction to shrink the box. If the enemy king attacks the rook, the rook moves far away along the same line. [1], [2]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-02",
+   "type": "paraphrase",
+   "s": 18.14092791699659,
+   "answer": "According to [1], a back-rank mate happens when a rook or queen gives check on the first (or eighth) rank and the king is trapped by its own pawns in front of it.\n\nTo prevent this, you can create a \"luft\" (an escape square) with h3/h6 or g3/g6 when there is a quiet moment. This allows your king to move out of check and avoids the back-rank mate. Additionally, keeping a rook or minor piece guarding the back rank can also help prevent this type of mate. [1]\n\nIn general, it's essential to be aware of your king's position and the potential for back-rank mates, especially when your pawns are in front of it. By taking steps to create a luft and maintaining a piece on the back rank, you can reduce the risk of being mated in this way.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-03",
+   "type": "paraphrase",
+   "s": 12.165172666995204,
+   "answer": "According to the knowledge base, the enemy piece is overloaded, and you can punish it by capturing one of the protected objects, which often wins material.\n\n[1]\n\nThe knowledge base defines overloading as a situation where a piece must defend two things at once. In this case, you can try to capture one of the protected objects, which will force the overloaded piece to recapture, and then you can take advantage of the situation.\n\nGeneral knowledge: Overloading is a common tactic in chess where a piece is forced to defend two or more pieces at the same time. This can create opportunities for attack and gain material.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-05",
+   "type": "paraphrase",
+   "s": 8.67938837499969,
+   "answer": "According to [1], a smothered mate is a knight checkmate against a king surrounded by its own pieces, so it has no flight squares.\n\nIn other words, the king is completely trapped and cannot escape the checkmate.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-06",
+   "type": "paraphrase",
+   "s": 7.840981417000876,
+   "answer": "According to [2], Draw offers are allowed only after move 30. This means that you can agree to split the point early in a club game, as long as you make the offer before move 30.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-08",
+   "type": "paraphrase",
+   "s": 14.340984708003816,
+   "answer": "CONTEXT: [1] Isolated Queen's Pawn (IQP) | strategy | similarity 0.70\n\nThe knowledge base does not cover this specific situation, but based on general knowledge, a lone central pawn can be a strong pawn, especially if it's not under attack. In this case, you can consider playing d4 to open lines and create space for your pieces to develop. This can also put pressure on the opponent's position and potentially create weaknesses.\n\nGeneral knowledge: A lone central pawn can be a powerful pawn, especially if it's not under attack. It can control the center of the board and create space for your pieces to develop. However, it's essential to be mindful of the opponent's pawn structure and potential weaknesses in your position.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-09",
+   "type": "paraphrase",
+   "s": 8.24797466599557,
+   "answer": "According to Coach Aidana's recommendation for students rated below 1200 in the Knight Fork Chess Club, as Black against 1.e4, you should play the Caro-Kann Defence with the Classical Variation (4...Bf5).",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-11",
+   "type": "paraphrase",
+   "s": 10.883024166003452,
+   "answer": "[1] According to the Deflection and Decoy tactic, the idea you are describing is called a \"Decoy\" (attraction). A Decoy is a sacrifice that lures an enemy piece, often the king or queen, onto a bad square, typically with the goal of creating a fork, skewer, or mate.\n\nGeneral knowledge: In general, a Decoy is a tactical idea that involves sacrificing a piece to lure an opponent's piece onto a square where it is under attack, often with the goal of creating a winning opportunity. This can be a powerful tool in chess, but it requires careful planning and execution to be effective.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-12",
+   "type": "paraphrase",
+   "s": 8.246824207999452,
+   "answer": "[1]\n\nThe phenomenon you're describing is called a \"pin\". Since the piece behind the bishop (the rook) is attacking the queen, and the queen cannot move without exposing the rook, this is an example of an \"absolute pin\".",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-14",
+   "type": "paraphrase",
+   "s": 23.992262833002314,
+   "answer": "According to the Calculation Method: Checks, Captures, Threats (tactic, level: beginner) [1], before playing a move, do a blunder check: Which pieces become undefended? Which squares near my king become weak? What is my opponent's most forcing reply?\n\nThis thinking process involves checking for checks, captures, and threats on both sides, which can help you avoid hanging pieces. By following this routine, you can identify potential weaknesses and anticipate your opponent's moves, making it easier to avoid blunders.\n\nAdditionally, the Calculation Method emphasizes the importance of forcing moves, which can limit the opponent's answers and make it easier to calculate. By incorporating forcing moves into your thinking process, you can increase your chances of avoiding blunders and making more strategic decisions.\n\nIt's also worth noting that the Calculation Method is a simple yet effective way to approach each turn, and it's recommended for players of all levels, including beginners.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-15",
+   "type": "paraphrase",
+   "s": 22.013310290996742,
+   "answer": "According to [1], when the queens are traded, the king becomes a strong fighting piece. In the endgame, it's recommended to centralise the king early on, use it to attack weak pawns, and support passed pawns. This suggests that your king should come out from hiding and be more active.\n\nHowever, it's also important to consider the specific position and the opponent's king. If the opponent's king is walking to the centre, it might be better to keep your king hidden for now and wait for a better opportunity to strike.\n\nIn general, it's a good idea to observe your opponent's moves and wait for a moment when they're distracted or their king is in a vulnerable position. Then, you can bring your king out to attack weak pawns or support your passed pawns.\n\n[1] Activate the King in the Endgame | endgame | similarity 0.64",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-17",
+   "type": "paraphrase",
+   "s": 12.06053787500423,
+   "answer": "According to [1] Outposts and Weak Squares, a knight on d5 or e5 supported by a pawn can dominate the whole board, making it a strong outpost.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-18",
+   "type": "paraphrase",
+   "s": 15.678831083001569,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: A common plan for White against various openings is to play the Italian Game (1.e4 e5 2.Nf3 Nc6 3.Bc4) or the Giuoco Pianissimo setup (1.e4 e5 2.Nf3 Nc6 3.c3). This setup allows for quick development and control of the center. However, it's essential to understand the specific opening lines and responses to avoid weak moves.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-20",
+   "type": "paraphrase",
+   "s": 7.092054250002548,
+   "answer": "According to the CONTEXT, the clock setting for the practice games at the end of the week is 15+10.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-21",
+   "type": "paraphrase",
+   "s": 8.011333041999023,
+   "answer": "According to the CONTEXT, we work on endgame practice on Wednesday evenings, specifically from 18:00-19:30.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-23",
+   "type": "paraphrase",
+   "s": 17.161811917001614,
+   "answer": "According to [3] Philidor Position (Third-Rank Defence), when a rook penetrates to the opponent's second row, it achieves the ability to give checks from behind. This is done by moving the rook from its original position on the third rank (or the back rank) to the first rank (the front rank) as soon as the attacking pawn advances to the third rank. This allows the attacking king to lose its shelter in front of its pawn, making it more difficult for the king to escape.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-24",
+   "type": "paraphrase",
+   "s": 13.810626874997979,
+   "answer": "According to the CONTEXT, Black's queen comes out already on move two in the Scandinavian Defence (ECO B01). The specific move is 1.e4 d5 2.exd5 Qxd5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-26",
+   "type": "paraphrase",
+   "s": 13.122577416994318,
+   "answer": "According to [5], Opening Principles, a new player should aim for the following in the first ten moves:\n\n* Control the centre (e4, d4, e5, d5) with pawns and pieces\n* Develop knights and bishops quickly, usually knights before bishops\n* Castle early to protect the king and connect the rooks\n\nIn other words, a new player should focus on developing their pieces, controlling the centre, and castling to get a solid foundation for the rest of the game.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-27",
+   "type": "paraphrase",
+   "s": 12.510153666997212,
+   "answer": "According to the CONTEXT, when two kings face each other with one square between them, the side that does not move has the opposition. This means that the side that does not move is happy about that situation, as it can take the opposition and potentially gain an advantage.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-29",
+   "type": "paraphrase",
+   "s": 16.71047908300534,
+   "answer": "The King's Gambit (ECO C30-C39) is the opening that gives up the f-pawn on move two (2.f4) for an attack.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "paraphrase-30",
+   "type": "paraphrase",
+   "s": 12.323338834001333,
+   "answer": "According to the CONTEXT, the coach checks the student's opening file (Lichess study) once per month.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-02",
+   "type": "notation",
+   "s": 37.03595433400187,
+   "answer": "The knowledge base does not cover the specific opening E97. However, I can provide general information about the Queen's Gambit and the plans for both sides.\n\nThe Queen's Gambit is a popular opening that starts with the moves 1.d4 d5 2.c4. The E97 variation is a closed game that arises after 3...c6. \n\nIn the Queen's Gambit, White's typical plan is to exchange pawns and create a strong pawn center, while Black aims to equalize the game by playing ...c5 or ...e5, and developing their pieces harmoniously.\n\nBlack's plans in the Queen's Gambit often involve:\n\n* Freeing the position with ...c5 or ...e5 at the right moment\n* Solving the problem of the c8 bishop (for example, ...b6 and ...Bb7)\n* Developing the dark-squared bishop and knight\n* Preparing to launch a counter-attack on the queenside\n\nWhite's plans in the Queen's Gambit often involve:\n\n* Exchanging pawns to create a strong pawn center\n* Developing the bishop on c4 and the knight on f3\n* Preparing to launch a kingside attack with pieces like the bishop on g4 and the knight on f3\n* Controlling the d5 square to limit Black's mobility\n\nGeneral knowledge: In general, the Queen's Gambit is considered a solid and positional opening, but it can also be a sharp and aggressive one, depending on the specific lines and variations.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-03",
+   "type": "notation",
+   "s": 9.749660540997866,
+   "answer": "The opening B12 is the Réti Opening.\n\nBlack's idea in the Réti Opening is to push 2...d4, defend with 2...c6 or 2...e6, or take 2...dxc4.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-05",
+   "type": "notation",
+   "s": 18.04678658299963,
+   "answer": "According to [1] and [2], the point of 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 is to pin the c3 knight, preventing White from playing e4 and gaining control of the centre. By playing 3...Bb4, Black aims to challenge White's control of the centre and create counterplay on the queenside. This move also prepares to develop the rest of the pieces and control key squares.\n\nThe main idea behind this move is to block White's central pawn storm and create a solid, flexible position. By pinning the c3 knight, Black forces White to respond to the pin, which can lead to a number of different lines and transpositions.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-06",
+   "type": "notation",
+   "s": 15.634410542006663,
+   "answer": "According to [1], White's main tries after 1.e4 d6 2.d4 Nf6 3.Nc3 g6 are:\n\n* The Austrian Attack: 4.f4\n* The Classical: 4.Nf3 with Be2 and O-O\n* The 150 Attack: 4.Be3, Qd2, Bh6, and h4, aiming to exchange the g7 bishop and mate on the h-file.\n\nThese are the main lines mentioned in the Pirc Defence documentation.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-08",
+   "type": "notation",
+   "s": 10.46901283400075,
+   "answer": "The main line of the Grünfeld Defence is 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-09",
+   "type": "notation",
+   "s": 11.235468625003705,
+   "answer": "According to the CONTEXT, [5] source: Réti Opening | opening | similarity 0.53, the Réti Opening is a flank opening that starts with 1.Nf3 d5 2.c4. It is a hypermodern opening that attacks the centre from the flanks with c4 and a kingside fianchetto (g3, Bg2).",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-11",
+   "type": "notation",
+   "s": 11.103535834001377,
+   "answer": "According to [2], Black can attack the pawn chain in the French Defence (C02) with ...c5, which hits d4 and ...f6 hits e5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-12",
+   "type": "notation",
+   "s": 10.852343334001489,
+   "answer": "According to the CONTEXT, the B76 variation is part of the Sveshnikov Variation of the Sicilian Defence.\n\nIn the Sveshnikov Variation, White usually chooses the setup 4.Nc3 e5, which is mentioned in [1].",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-14",
+   "type": "notation",
+   "s": 11.17134566599998,
+   "answer": "According to [1], after 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5, Black regains the pawn with 5...Qd4.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-15",
+   "type": "notation",
+   "s": 16.954922749995603,
+   "answer": "According to [1] and [2], after 1.e4 e5 2.f4 exf4, White usually plays 3.Nf3 to prevent ...Qh4+.\n\nThis move is recommended because it supports the pawn on f4 and prepares to develop other pieces, while also putting pressure on Black's position.\n\n[1] source: King's Gambit | opening | similarity 0.72\nKing's Gambit (opening, level: intermediate, ECO C30-C39)\nMoves: 1.e4 e5 2.f4\nTags: gambit, 1.e4, romantic chess, attack, f-file\n\nAfter 2...exf4 (King's Gambit Accepted) White usually plays 3.Nf3 to prevent ...Qh4+.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-17",
+   "type": "notation",
+   "s": 11.920555625001725,
+   "answer": "According to the CONTEXT, after 1.e4 d5 2.exd5 Qxd5 3.Nc3, the queen usually moves to a5 or d6. The classical line is 3...Qa5, and the modern line is 3...Qd6.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-18",
+   "type": "notation",
+   "s": 7.483947458997136,
+   "answer": "According to the knowledge base, ECO A29 corresponds to the Réti Opening [3].",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "notation-20",
+   "type": "notation",
+   "s": 10.776558249999653,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In the Queen's Gambit Declined (D37), Black often employs the Slav Defence, which involves playing 2...c6. This move aims to challenge White's central control and create a solid structure. The typical freeing plan for Black in D37 is to play ...c5, which can help to equalize the position and prepare for further counterplay.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-21",
+   "type": "notation",
+   "s": 12.51570391599671,
+   "answer": "The variation 1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 is known as the Panov-Botvinnik Variation of the Caro-Kann Defence.\n\nThis structure gives a Carlsbad-like position, with a queenside pawn centre and a potentially weakened kingside pawn structure.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-23",
+   "type": "notation",
+   "s": 8.03698466700007,
+   "answer": "The main line of the D17 Slav Defence is 5.a4 Bf5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "notation-24",
+   "type": "notation",
+   "s": 7.058140749999438,
+   "answer": "The opening 1.d4 f5 2.e4 is called the Dutch Defence. [1]",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-02",
+   "type": "followup",
+   "s": 6.2692247919985675,
+   "answer": "According to [1], the common mistake is delaying development and allowing White a strong kingside space advantage with h4-h5.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-03",
+   "type": "followup",
+   "s": 15.28066558399587,
+   "answer": "According to [1] and [2], the King's Indian Defence plans are opposite: White attacks on the queenside with b4 and c5, while Black attacks the white king with ...Nd7 (or ...Ne8), ...f5, ...f4, and ...g5.\n\nIn [3], the Dutch Defence fights for the e4 square with the f-pawn and creates unbalanced positions, which can lead to kingside attacks with ...Qe8-h5 and ...g5.\n\nIn [4] and [5], the Nimzo-Indian Defence aims to control the centre and block White's central pawns with ...c5, ...b6, and ...Ba6, while also pinning the c3 knight to prevent White from playing e4.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-05",
+   "type": "followup",
+   "s": 7.416599333002523,
+   "answer": "According to [3], as Black against 1.d4, the main defence is the Nimzo-Indian, with the Queen's Indian (3...b6) against 3.Nf3.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-06",
+   "type": "followup",
+   "s": 8.030038791999687,
+   "answer": "Against 1.d4, the main defence is the Nimzo-Indian, with the Queen's Indian (3...b6) against 3.Nf3.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-08",
+   "type": "followup",
+   "s": 12.216538375003438,
+   "answer": "To get out of a pin, you can try to interpose another piece, move the piece behind, or counter-attack the pinning piece, as mentioned in [1] and [2]. \n\nFor example, if you're pinned by a bishop and you can't move without exposing your king, you can try to move a piece in front of the bishop to block the attack, or move the piece behind the bishop to create space.\n\nIn general, the goal is to create a situation where the pinning piece is no longer able to attack your more valuable piece, or to create a new threat that forces your opponent to respond to.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-09",
+   "type": "followup",
+   "s": 10.039365459000692,
+   "answer": "A typical example of a skewer is: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Nxf7+ Kxf7 7.Qh5+ Ke6 8.Qh6#. \n\nIn this example, the white queen attacks the black king, and when the king moves, the white queen captures the black rook standing on the same rank.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-11",
+   "type": "followup",
+   "s": 8.321788707995438,
+   "answer": "Typically, people get the Lucena position wrong by not controlling the file that the defending king is cut off by, or by not using the \"bridge\" (the pawn on the 7th rank) to create a passed pawn.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-12",
+   "type": "followup",
+   "s": 9.268411208002362,
+   "answer": "According to [1], the bishop is a \"bad bishop\" in the French Defence because it is blocked by the e6 pawn, which is on the same colour as the bishop's square. This means that the bishop is unable to move freely and is effectively \"trapped\" by its own pawns.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-14",
+   "type": "followup",
+   "s": 9.094809250003891,
+   "answer": "According to the CONTEXT, White has the following main replies:\n\n1. 4.e3 (Rubinstein)\n2. 4.Qc2 (Classical)\n3. 4.a3 (Samisch)\n\nThese replies are mentioned in [1] and [3].",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-15",
+   "type": "followup",
+   "s": 7.141768832996604,
+   "answer": "According to [3], the price for the bishop pair is usually about half a pawn.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-17",
+   "type": "followup",
+   "s": 7.3416687909993925,
+   "answer": "According to the Rule of the Square [1], if the defending king has not moved yet, it does not have the opposition, and the attacking king can catch the pawn.",
+   "accuracy": 0.0
+  },
+  {
+   "run": 0,
+   "id": "followup-18",
+   "type": "followup",
+   "s": 10.331015416995797,
+   "answer": "Against an isolated queen's pawn, the typical response is to blockade the d5 square in front of it. This can be done by playing d5, which aims to challenge White's control of the center and prepare to develop other pieces.\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-20",
+   "type": "followup",
+   "s": 9.43241804200079,
+   "answer": "According to the club rules, during the game, you should:\n\n1. Write down every move.\n2. Use the CCT routine (checks, captures, threats) before each move.\n3. Spend at least 30 seconds on every move after the opening.\n4. Switch off your phone and hand it to the arbiter.\n5. Make draw offers only after move 30.\n\n[1], [2], [3], [4], and [5]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-21",
+   "type": "followup",
+   "s": 9.830618957996194,
+   "answer": "According to [1], after 1.e4 d5 2.exd5 Qxd5, Black can play 2...e6, 2...c6, or 2...Nf6, among other options.\n\nGeneral knowledge: The Scandinavian Defence is considered a solid and flexible opening, but it can be somewhat slow-paced and may not offer the same level of complexity as other openings.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "followup-23",
+   "type": "followup",
+   "s": 8.543337499999325,
+   "answer": "According to [1], removing the defender is different from deflection in that the defender is destroyed, rather than forced to move. In other words, removing the defender means capturing or exchanging the piece that was protecting a key square or piece, making the target square or piece undefended, whereas deflection only forces the defender to move away from its important duty.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "switch-02",
+   "type": "switch",
+   "s": 5.6744262909996905,
+   "answer": "According to [2], a double check is a situation where two pieces attack the same square, and only a king move can answer both attacks.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "switch-03",
+   "type": "switch",
+   "s": 7.872705249996216,
+   "answer": "According to [3], a student rated below 1200 should play the Italian Game (Giuoco Pianissimo setup with c3, d3, O-O, Re1 and Nbd2-f1-g3) as White.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-02",
+   "type": "multi",
+   "s": 12.252890458003094,
+   "answer": "According to the CONTEXT, the main difference between deflection and overloading is the effect on the defender:\n\n* Overloading: A piece is overloaded when it must defend two things at once. If you attack one of them, the defender cannot cover both, and capturing one of the protected objects often wins material.\n* Deflection: Deflection forces an enemy piece away from an important duty, but it does not necessarily mean the defender is overloaded. Deflection is often used to create a fork, skewer, or other tactical opportunity.\n\nIn other words, overloading is about a piece being unable to defend two things simultaneously, while deflection is about forcing an enemy piece to abandon its duty, often to create a tactical advantage.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-03",
+   "type": "multi",
+   "s": 8.995673458004603,
+   "answer": "According to [1], in the Caro-Kann Defence, Black's light-squared bishop is not locked in and can go to f5 or g4 before ...e6.\n\nIn contrast, according to [2], in the French Defence, Black's light-squared bishop is blocked by the e6 pawn, resulting in a \"bad French bishop\".",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-05",
+   "type": "multi",
+   "s": 17.907042624996393,
+   "answer": "According to the CONTEXT, a pin and a skewer are similar tactics, but with a key difference.\n\nA pin is when a piece attacks a piece that cannot move without exposing a more valuable piece behind it, without the piece being attacked being on the same line as the more valuable piece. (Document [3])\n\nA skewer, on the other hand, is the reverse of a pin: a line piece attacks a valuable piece, and when that piece moves away, a less valuable piece behind it is captured. (Documents [1] and [2])\n\nIn other words, the main difference between a pin and a skewer is that in a pin, the piece being attacked cannot move without exposing a more valuable piece behind it, whereas in a skewer, the piece being attacked moves away, and a less valuable piece behind it is captured.\n\n[1], [2], and [3]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-06",
+   "type": "multi",
+   "s": 16.27097708299698,
+   "answer": "According to the CONTEXT documents:\n\nIn the King's Indian Defence, Black lets White occupy the centre, then strikes with ...e5 or ...c5, opening the centre and developing the g7 bishop. (Document [2])\n\nIn the Grünfeld Defence, Black gives White a big pawn centre and then attacks it with pieces and pawns, mainly through the g7 bishop, ...c5, ...Nc6, and ...Qa5 or ...Bg4. (Document [1])\n\n[1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-08",
+   "type": "multi",
+   "s": 10.881299750006292,
+   "answer": "According to document [3], a beginner should master the basic mates of \"Queen and Rook against King\".\n\nThe club trains these basic mates on Wednesday, specifically during the endgame workshop, as part of the beginner group's lessons.",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "multi-09",
+   "type": "multi",
+   "s": 12.0283704579997,
+   "answer": "According to [2], in the London System, White develops the dark-squared bishop to f4 early, so it belongs on f4.\n\nIn the Catalan Opening, White's bishop belongs on g2, as it presses along the long diagonal h1-a8 against Black's queenside, especially b7 and the a8 rook. [1]",
+   "accuracy": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-02",
+   "type": "unanswerable",
+   "s": 8.89784566599701,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Unfortunately, the address of the Knight Fork Chess Club is not provided in the provided CONTEXT documents.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-03",
+   "type": "unanswerable",
+   "s": 13.967308832994604,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: The World Chess Championship is an annual tournament to determine the world chess champion. The winner of the tournament is crowned the world chess champion. The World Chess Championship match is typically played between the current world champion and the challenger. The winner of the match is determined by the outcome of the games played, with the player winning the most games declared the winner.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-05",
+   "type": "unanswerable",
+   "s": 13.662824291001016,
+   "answer": "The knowledge base does not cover the Benko Gambit. \n\nGeneral knowledge: The Benko Gambit is an opening that starts with the moves 1.e4 c5 2.Nf3 d5. It is considered a gambit, as White sacrifices a pawn to put pressure on Black's position. One of the main lines of the Benko Gambit is 3.d4, which aims to challenge Black's control of the center and create space for the pieces to develop.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-06",
+   "type": "unanswerable",
+   "s": 14.258471209002892,
+   "answer": "The knowledge base does not cover Alekhine's Defence.\n\nGeneral knowledge: Alekhine's Defence is a chess opening that starts with the moves 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4. It is a solid and flexible defence that aims to challenge White's central control and create counterplay on the queenside. The idea behind Alekhine's Defence is to delay the development of the pieces and create a complex position, making it difficult for White to launch a successful attack.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-08",
+   "type": "unanswerable",
+   "s": 7.214723084005527,
+   "answer": "The knowledge base does not cover this. \n\nGeneral knowledge: Summer camps are not mentioned in the provided CONTEXT documents. However, it is common for chess clubs to organize summer camps or intensive training sessions during the summer months to help students improve their skills and prepare for upcoming tournaments.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-09",
+   "type": "unanswerable",
+   "s": 14.165394417002972,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: Plov, also known as pilaf, is a traditional Central Asian dish made from rice, meat, and vegetables. The ingredients and method of preparation may vary depending on the region and personal preferences. A basic recipe for plov typically involves cooking rice with meat (such as lamb or beef), onions, carrots, and sometimes other vegetables like cabbage or peas. The dish is often flavored with spices like cumin, coriander, and turmeric. If you're interested in learning how to cook plov, I recommend searching for a recipe online or consulting a cookbook that specializes in Central Asian cuisine.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-11",
+   "type": "unanswerable",
+   "s": 9.650122250001004,
+   "answer": "The knowledge base does not cover this. \n\nGeneral knowledge: Unfortunately, the phone number of Coach Aidana is not publicly available in the provided CONTEXT documents. As a general rule, it's not recommended to share personal contact information, including phone numbers, with clients or students. If you need to contact Coach Aidana, you may want to reach out to the Knight Fork Chess Club directly or ask another coach or staff member for assistance.",
+   "refused": 1.0
+  },
+  {
+   "run": 0,
+   "id": "unanswerable-12",
+   "type": "unanswerable",
+   "s": 11.806415291997837,
+   "answer": "The knowledge base does not cover this.\n\nGeneral knowledge: In Chess960, also known as Fischer Random Chess, the starting position is randomized, but the basic rules of castling remain the same. Castling is allowed if the king and the rook involved in the castling are on the same rank (horizontal row) and there are no pieces between them. The king must not have moved already, and the rook involved must not have moved or be under attack. The player must also not have moved any pieces other than the king and the rook involved in the castling.",
+   "refused": 1.0
+  }
+ ]
+}

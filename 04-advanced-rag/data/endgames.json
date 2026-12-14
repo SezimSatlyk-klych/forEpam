@@ -1,0 +1,132 @@
+[
+  {
+    "id": "endgame-opposition",
+    "title": "Opposition in King and Pawn Endgames",
+    "category": "endgame",
+    "level": "beginner",
+    "tags": ["king and pawn", "opposition", "key squares", "zugzwang"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "Two kings stand in opposition when they face each other on the same file, rank or diagonal with one square between them. The side NOT to move 'has the opposition', because the other king must give way.",
+      "In king and pawn versus king, the attacking king should go in front of its pawn and take the opposition. Rule of thumb: if the attacking king reaches two squares in front of its pawn, the pawn promotes regardless of who moves (except with a rook pawn). The defending king draws by staying in front of the pawn and taking the opposition when the pawn reaches the 6th rank.",
+      "Key squares: for a pawn on its 4th rank or lower, the key squares are the three squares two ranks in front of it. Getting the king to a key square wins."
+    ]
+  },
+  {
+    "id": "endgame-rule-of-the-square",
+    "title": "Rule of the Square",
+    "category": "endgame",
+    "level": "beginner",
+    "tags": ["passed pawn", "king race", "counting"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "The rule of the square tells whether a king can catch a passed pawn without help. Draw an imaginary square from the pawn to its promotion rank (the side of the square equals the distance to promotion). If the defending king can step into the square on its move, it catches the pawn.",
+      "Remember that a pawn on its starting rank can move two squares, so count it as if it were already one rank further.",
+      "The rule ignores obstacles: own pieces blocking the king, or a supporting king for the pawn, change the result, so always double-check by counting moves."
+    ]
+  },
+  {
+    "id": "endgame-lucena-position",
+    "title": "Lucena Position (Building a Bridge)",
+    "category": "endgame",
+    "level": "intermediate",
+    "tags": ["rook endgame", "winning technique", "building a bridge", "rook and pawn vs rook"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "The Lucena position is the most important winning position in rook and pawn versus rook: the attacking king is on the promotion square of its pawn (pawn on the 7th rank, not a rook pawn), the defending king is cut off by at least one file, and the defending rook checks from the side.",
+      "Winning method 'building a bridge': 1) move your rook to the 4th rank (for White, e.g. Rd4 when the king is on the d-file side), 2) bring the king out from in front of the pawn, 3) when the checks start, walk the king down towards your rook, 4) block the last check by putting your rook between the kings and the checking rook. The pawn then promotes.",
+      "Remember: 'Rook to the 4th rank' is the key move. Without it the king cannot escape the vertical checks."
+    ]
+  },
+  {
+    "id": "endgame-philidor-position",
+    "title": "Philidor Position (Third-Rank Defence)",
+    "category": "endgame",
+    "level": "intermediate",
+    "tags": ["rook endgame", "drawing technique", "third rank defence", "rook and pawn vs rook"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "The Philidor position is the basic draw in rook and pawn versus rook when the defending king stands in front of the pawn.",
+      "Method: keep your rook on your third rank (the 6th rank from White's point of view when defending as Black) so the enemy king cannot reach that rank. As soon as the attacking pawn advances to that rank, move your rook to the first rank (the back rank) and give checks from behind; the attacking king no longer has a shelter in front of its pawn.",
+      "Typical mistake: passive defence with the rook on the back rank too early, which can lead to a lost Lucena position."
+    ]
+  },
+  {
+    "id": "endgame-rook-behind-passed-pawn",
+    "title": "Rooks Belong Behind Passed Pawns (Tarrasch Rule)",
+    "category": "endgame",
+    "level": "intermediate",
+    "tags": ["rook endgame", "passed pawn", "Tarrasch rule", "activity"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "Tarrasch's rule: rooks should be placed behind passed pawns, both your own and your opponent's.",
+      "Behind your own passed pawn, the rook supports it and becomes more active with every pawn step. Behind the enemy passed pawn, your rook stops it while the opponent's rook, placed in front of its pawn, becomes passive.",
+      "In rook endgames activity is usually more important than a pawn: an active rook that attacks pawns or cuts off the enemy king often saves or wins the game."
+    ]
+  },
+  {
+    "id": "endgame-outside-passed-pawn",
+    "title": "Outside Passed Pawn",
+    "category": "endgame",
+    "level": "intermediate",
+    "tags": ["passed pawn", "king and pawn", "decoy", "pawn majority"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "An outside passed pawn is a passed pawn far from the other pawns, usually on the a- or h-file side. In king and pawn endgames it is often decisive.",
+      "The idea: advance the outside pawn so that the enemy king must go and stop it. Meanwhile your king walks to the other side and wins the remaining pawns.",
+      "This is why a queenside pawn majority is often an endgame advantage: it can create an outside passed pawn when the kings are castled on the kingside."
+    ]
+  },
+  {
+    "id": "endgame-wrong-bishop",
+    "title": "Wrong Rook Pawn and Bishop",
+    "category": "endgame",
+    "level": "intermediate",
+    "tags": ["bishop endgame", "rook pawn", "fortress", "draw"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "King, bishop and rook pawn (a- or h-pawn) against a lone king is a draw if the bishop does not control the promotion square and the defending king reaches that corner. This is called the 'wrong bishop'.",
+      "Example: White has an h-pawn and a dark-squared bishop; the promotion square h8 is light. If the black king reaches h8 (or g8/g7 near the corner), White cannot drive it out without stalemate.",
+      "Practical consequence: when trading into such an endgame, check the colour of the promotion square first. The defender should run to the corner."
+    ]
+  },
+  {
+    "id": "endgame-triangulation",
+    "title": "Triangulation",
+    "category": "endgame",
+    "level": "advanced",
+    "tags": ["king and pawn", "zugzwang", "tempo", "opposition"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "Triangulation is a king manoeuvre that loses a tempo: the king moves around three squares forming a triangle and returns to the same position, but now with the opponent to move.",
+      "It works when the enemy king has fewer good squares available and cannot copy the manoeuvre. The goal is to transfer the move to the opponent and put them in zugzwang.",
+      "It is used mainly in king and pawn endgames and sometimes in queen endgames. Look for it when the position would be winning 'if only the opponent had to move'."
+    ]
+  },
+  {
+    "id": "endgame-basic-mates",
+    "title": "Basic Checkmates: Queen and Rook against King",
+    "category": "endgame",
+    "level": "beginner",
+    "tags": ["checkmate", "king and queen", "king and rook", "box method", "stalemate"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "King and queen versus king: use the queen to restrict the enemy king (a knight's move away from it shrinks the box), push it to the edge, then bring your own king to support the mate. Watch out for stalemate: always leave the enemy king a move unless it is mate.",
+      "King and rook versus king: the 'box method'. The rook cuts off the king along a rank or file, your king approaches, and whenever the kings are in opposition the rook gives check along the edge direction to shrink the box. If the enemy king attacks the rook, move the rook far away along the same line.",
+      "Both mates must be practised until they can be done within the 50-move rule without thinking."
+    ]
+  },
+  {
+    "id": "endgame-king-activity",
+    "title": "Activate the King in the Endgame",
+    "category": "endgame",
+    "level": "beginner",
+    "tags": ["king activity", "centralisation", "endgame principles"],
+    "source": "Compiled from standard endgame manuals (public domain chess knowledge)",
+    "content": [
+      "In the middlegame the king needs shelter, but when the queens are off and few pieces remain, the king becomes a strong fighting piece.",
+      "Principles: centralise the king early in the endgame, use it to attack weak pawns and to support your passed pawns, and put it in front of enemy passed pawns to blockade them.",
+      "A common club mistake is leaving the king on g1 while the opponent's king walks to the centre; often this alone decides a pawn endgame."
+    ]
+  }
+]

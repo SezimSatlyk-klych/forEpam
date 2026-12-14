@@ -1,0 +1,80 @@
+[
+  {
+    "id": "strategy-opening-principles",
+    "title": "Opening Principles",
+    "category": "strategy",
+    "level": "beginner",
+    "tags": ["development", "centre control", "castling", "opening rules"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "Basic rules for the opening: control the centre (e4, d4, e5, d5) with pawns and pieces; develop knights and bishops quickly, usually knights before bishops; castle early to protect the king and connect the rooks.",
+      "Avoid: moving the same piece twice without a reason, bringing the queen out too early (it gets chased with tempo), making too many pawn moves, and grabbing pawns while behind in development.",
+      "A practical checklist after about 10 moves: are all minor pieces developed, is the king castled, are the rooks connected, and do I have a stake in the centre?"
+    ]
+  },
+  {
+    "id": "strategy-isolated-queens-pawn",
+    "title": "Isolated Queen's Pawn (IQP)",
+    "category": "strategy",
+    "level": "advanced",
+    "tags": ["pawn structure", "isolani", "d5 square", "blockade", "piece activity"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "An isolated queen's pawn is a d-pawn with no friendly pawns on the c- and e-files. It arises from openings like the Panov-Botvinnik Caro-Kann, the Tarrasch Defence and some Queen's Gambit lines.",
+      "For the side with the IQP: it gives space and outposts (e5/c5 for White), and supports a kingside attack. The typical break is d4-d5 to open lines. Keep pieces on the board.",
+      "For the side playing against the IQP: blockade the square in front of it (d5 for Black against a white pawn on d4), ideally with a knight, exchange pieces, and attack the pawn in the endgame where it becomes a pure weakness."
+    ]
+  },
+  {
+    "id": "strategy-outposts-weak-squares",
+    "title": "Outposts and Weak Squares",
+    "category": "strategy",
+    "level": "intermediate",
+    "tags": ["outpost", "weak square", "hole", "knight", "pawn structure"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "A weak square (hole) is a square that can no longer be defended by a pawn. An outpost is such a square in the opponent's half, supported by your own pawn, where a piece cannot be chased away by enemy pawns.",
+      "Knights are the best pieces for outposts because they are short-range and need stable squares. A knight on d5 or e5 supported by a pawn can dominate the whole board.",
+      "Every pawn move creates weaknesses because pawns cannot move backward. Before pushing a pawn, ask which squares it will stop defending."
+    ]
+  },
+  {
+    "id": "strategy-open-files-rooks",
+    "title": "Open Files and the 7th Rank",
+    "category": "strategy",
+    "level": "intermediate",
+    "tags": ["rooks", "open file", "seventh rank", "doubling rooks"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "Rooks need open files (no pawns) or half-open files (only enemy pawns) to become active. The side that controls the only open file often gets a lasting advantage.",
+      "Plan: occupy the open file, double rooks on it, and invade on the 7th rank (2nd rank for Black). A rook on the 7th attacks pawns from the side and restricts the enemy king; two rooks on the 7th ('pigs on the seventh') often create mating threats.",
+      "If you cannot control the file, consider placing pieces to cover the entry squares so the opponent's rooks cannot invade."
+    ]
+  },
+  {
+    "id": "strategy-bishop-pair",
+    "title": "Bishop Pair and Good versus Bad Bishop",
+    "category": "strategy",
+    "level": "intermediate",
+    "tags": ["bishop pair", "bad bishop", "good bishop", "minor pieces", "open position"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "Two bishops together control squares of both colours and are especially strong in open positions with pawns on both wings. The bishop pair is usually worth about half a pawn.",
+      "A 'bad bishop' is blocked by its own pawns fixed on the same colour, like the c8 bishop in the French Defence. A 'good bishop' has its pawns on the opposite colour.",
+      "Practical advice: put your pawns on the opposite colour of your remaining bishop; keep the position open when you have the bishops; close it and trade one bishop when you play against them."
+    ]
+  },
+  {
+    "id": "strategy-prophylaxis",
+    "title": "Prophylaxis",
+    "category": "strategy",
+    "level": "advanced",
+    "tags": ["prophylactic thinking", "Nimzowitsch", "opponent's plan", "defence"],
+    "source": "Compiled from standard chess strategy books (public domain chess knowledge)",
+    "content": [
+      "Prophylaxis means preventing your opponent's plan before it happens, a concept developed by Aron Nimzowitsch.",
+      "Method: before choosing a move, ask 'What does my opponent want to do if it were their move?'. Then decide whether to stop that idea (for example a pawn move that controls a key square, or moving the king away from a future pin) or to ignore it because your own plan is faster.",
+      "Typical prophylactic moves: h3 to stop ...Bg4 or ...Ng4, a3 to stop ...Bb4 or ...Nb4, and Kb1 after queenside castling, so the king leaves the c1-h6 diagonal and defends the a2 pawn."
+    ]
+  }
+]

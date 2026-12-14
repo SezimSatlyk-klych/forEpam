@@ -1,0 +1,2069 @@
+[
+ {
+  "id": "direct-01",
+  "type": "direct",
+  "split": "dev",
+  "question": "What are the key squares for a pawn in king and pawn endings?",
+  "history": [],
+  "evidence": [
+   [
+    "key squares are the three squares two ranks in front"
+   ]
+  ],
+  "facts": [
+   "two ranks|2 ranks"
+  ]
+ },
+ {
+  "id": "direct-02",
+  "type": "direct",
+  "split": "test",
+  "question": "How do I win the Lucena position?",
+  "history": [],
+  "evidence": [
+   [
+    "move your rook to the 4th rank"
+   ]
+  ],
+  "facts": [
+   "4th|fourth|bridge"
+  ]
+ },
+ {
+  "id": "direct-03",
+  "type": "direct",
+  "split": "test",
+  "question": "How does the Philidor defence in rook endings work?",
+  "history": [],
+  "evidence": [
+   [
+    "keep your rook on your third rank"
+   ]
+  ],
+  "facts": [
+   "third|3rd|6th|sixth"
+  ]
+ },
+ {
+  "id": "direct-04",
+  "type": "direct",
+  "split": "dev",
+  "question": "What is the Tarrasch rule about rooks?",
+  "history": [],
+  "evidence": [
+   [
+    "rooks should be placed behind passed pawns"
+   ]
+  ],
+  "facts": [
+   "behind"
+  ]
+ },
+ {
+  "id": "direct-05",
+  "type": "direct",
+  "split": "test",
+  "question": "Which setups exist in the Dutch Defence?",
+  "history": [],
+  "evidence": [
+   [
+    "Main setups: the Stonewall"
+   ]
+  ],
+  "facts": [
+   "stonewall"
+  ]
+ },
+ {
+  "id": "direct-06",
+  "type": "direct",
+  "split": "test",
+  "question": "What is the pyramid in the London System?",
+  "history": [],
+  "evidence": [
+   [
+    "building the 'pyramid' c3-d4-e3"
+   ]
+  ],
+  "facts": [
+   "c3.{0,12}d4.{0,12}e3"
+  ]
+ },
+ {
+  "id": "direct-07",
+  "type": "direct",
+  "split": "dev",
+  "question": "What does zwischenzug mean?",
+  "history": [],
+  "evidence": [
+   [
+    "is an unexpected forcing move"
+   ]
+  ],
+  "facts": [
+   "in-between|intermediate|unexpected|forcing"
+  ]
+ },
+ {
+  "id": "direct-08",
+  "type": "direct",
+  "split": "test",
+  "question": "When does the Saturday club tournament start?",
+  "history": [],
+  "evidence": [
+   [
+    "Saturday 11:00: rapid club tournament"
+   ]
+  ],
+  "facts": [
+   "11:00|11 ?am"
+  ]
+ },
+ {
+  "id": "direct-09",
+  "type": "direct",
+  "split": "test",
+  "question": "What homework do club students get every week?",
+  "history": [],
+  "evidence": [
+   [
+    "10 puzzles per day"
+   ]
+  ],
+  "facts": [
+   "10 puzzles|ten puzzles"
+  ]
+ },
+ {
+  "id": "direct-10",
+  "type": "direct",
+  "split": "dev",
+  "question": "How many Saturday games do I need before I can enter an official rated tournament?",
+  "history": [],
+  "evidence": [
+   [
+    "at least 20 games"
+   ]
+  ],
+  "facts": [
+   "\\b20\\b|twenty"
+  ]
+ },
+ {
+  "id": "direct-11",
+  "type": "direct",
+  "split": "test",
+  "question": "What is the minority attack in the Queen's Gambit?",
+  "history": [],
+  "evidence": [
+   [
+    "minority attack: pawns b4-b5"
+   ]
+  ],
+  "facts": [
+   "b4|b5|c6"
+  ]
+ },
+ {
+  "id": "direct-12",
+  "type": "direct",
+  "split": "test",
+  "question": "What are the typical conditions for the Greek Gift sacrifice?",
+  "history": [],
+  "evidence": [
+   [
+    "no black knight on f6"
+   ]
+  ],
+  "facts": [
+   "d3|g5|f6"
+  ]
+ },
+ {
+  "id": "direct-13",
+  "type": "direct",
+  "split": "dev",
+  "question": "What is the difference between an absolute and a relative pin?",
+  "history": [],
+  "evidence": [
+   [
+    "Absolute pin: the piece behind is the king"
+   ]
+  ],
+  "facts": [
+   "king"
+  ]
+ },
+ {
+  "id": "direct-14",
+  "type": "direct",
+  "split": "test",
+  "question": "What is the wrong bishop endgame?",
+  "history": [],
+  "evidence": [
+   [
+    "bishop does not control the promotion square"
+   ]
+  ],
+  "facts": [
+   "promotion|promoting|corner"
+  ]
+ },
+ {
+  "id": "direct-15",
+  "type": "direct",
+  "split": "test",
+  "question": "What is triangulation in chess?",
+  "history": [],
+  "evidence": [
+   [
+    "king manoeuvre that loses a tempo"
+   ]
+  ],
+  "facts": [
+   "tempo|zugzwang|opponent to move"
+  ]
+ },
+ {
+  "id": "direct-16",
+  "type": "direct",
+  "split": "dev",
+  "question": "What is the Austrian Attack against the Pirc?",
+  "history": [],
+  "evidence": [
+   [
+    "the Austrian Attack 4.f4"
+   ]
+  ],
+  "facts": [
+   "f4"
+  ]
+ },
+ {
+  "id": "direct-17",
+  "type": "direct",
+  "split": "test",
+  "question": "How much is the bishop pair worth?",
+  "history": [],
+  "evidence": [
+   [
+    "usually worth about half a pawn"
+   ]
+  ],
+  "facts": [
+   "half a pawn|0\\.5"
+  ]
+ },
+ {
+  "id": "direct-18",
+  "type": "direct",
+  "split": "test",
+  "question": "What is the Marshall Attack?",
+  "history": [],
+  "evidence": [
+   [
+    "Marshall Attack 8...d5"
+   ]
+  ],
+  "facts": [
+   "d5"
+  ]
+ },
+ {
+  "id": "direct-19",
+  "type": "direct",
+  "split": "dev",
+  "question": "Who developed the concept of prophylaxis?",
+  "history": [],
+  "evidence": [
+   [
+    "developed by Aron Nimzowitsch"
+   ]
+  ],
+  "facts": [
+   "nimzowitsch"
+  ]
+ },
+ {
+  "id": "direct-20",
+  "type": "direct",
+  "split": "test",
+  "question": "What is the box method?",
+  "history": [],
+  "evidence": [
+   [
+    "The rook cuts off the king along a rank or file"
+   ]
+  ],
+  "facts": [
+   "rook"
+  ]
+ },
+ {
+  "id": "paraphrase-01",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "My opponent's pawn is running to promote and only my king can chase it. How do I know if I get there in time?",
+  "history": [],
+  "evidence": [
+   [
+    "imaginary square from the pawn"
+   ]
+  ],
+  "facts": [
+   "square"
+  ]
+ },
+ {
+  "id": "paraphrase-02",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "I got mated on the first row because my own pawns blocked my king. How do I prevent that?",
+  "history": [],
+  "evidence": [
+   [
+    "make 'luft'"
+   ]
+  ],
+  "facts": [
+   "luft|h3|escape"
+  ]
+ },
+ {
+  "id": "paraphrase-03",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "One enemy piece is guarding two things at the same time. How can I punish that?",
+  "history": [],
+  "evidence": [
+   [
+    "must defend two things at once",
+    "Any piece with two jobs is a target"
+   ]
+  ],
+  "facts": [
+   "overload|captur|attack"
+  ]
+ },
+ {
+  "id": "paraphrase-04",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "How do I stop my opponent's idea before they even start it?",
+  "history": [],
+  "evidence": [
+   [
+    "preventing your opponent's plan before it happens",
+    "What does my opponent want to do"
+   ]
+  ],
+  "facts": [
+   "prophyla|opponent want"
+  ]
+ },
+ {
+  "id": "paraphrase-05",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "A knight checkmated a king that was completely surrounded by its own pieces. What is that called?",
+  "history": [],
+  "evidence": [
+   [
+    "knight checkmate against a king surrounded"
+   ]
+  ],
+  "facts": [
+   "smothered"
+  ]
+ },
+ {
+  "id": "paraphrase-06",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "Can I agree to split the point early in a club game?",
+  "history": [],
+  "evidence": [
+   [
+    "Draw offers are allowed only after move 30"
+   ]
+  ],
+  "facts": [
+   "30"
+  ]
+ },
+ {
+  "id": "paraphrase-07",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "What must I do with my mobile during a round?",
+  "history": [],
+  "evidence": [
+   [
+    "Phones must be switched off"
+   ]
+  ],
+  "facts": [
+   "switched off|turned off|arbiter|switch"
+  ]
+ },
+ {
+  "id": "paraphrase-08",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "I have a lone central pawn with no neighbours on the adjacent files. How should I play?",
+  "history": [],
+  "evidence": [
+   [
+    "it gives space and outposts"
+   ]
+  ],
+  "facts": [
+   "d5|attack|outpost|space"
+  ]
+ },
+ {
+  "id": "paraphrase-09",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "I'm rated 1050. What does our club want me to play as Black versus the king's pawn?",
+  "history": [],
+  "evidence": [
+   [
+    "play the Caro-Kann Defence with the Classical Variation"
+   ]
+  ],
+  "facts": [
+   "caro"
+  ]
+ },
+ {
+  "id": "paraphrase-10",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "I'm rated 1500 and like sharp positions. What does the coach recommend against 1.e4?",
+  "history": [],
+  "evidence": [
+   [
+    "Sicilian Najdorf (for tactical players)"
+   ]
+  ],
+  "facts": [
+   "najdorf|sicilian"
+  ]
+ },
+ {
+  "id": "paraphrase-11",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "I want to lure the enemy king onto a terrible square by giving up a piece. What is this idea called?",
+  "history": [],
+  "evidence": [
+   [
+    "it lures an enemy piece"
+   ]
+  ],
+  "facts": [
+   "decoy|attraction"
+  ]
+ },
+ {
+  "id": "paraphrase-12",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "My bishop steps aside and suddenly my rook behind it is hitting their queen. What do we call it?",
+  "history": [],
+  "evidence": [
+   [
+    "uncovers an attack by a line piece"
+   ]
+  ],
+  "facts": [
+   "discover"
+  ]
+ },
+ {
+  "id": "paraphrase-13",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "I attack the queen along a line, she moves and I win the rook that stood behind her. What is this trick?",
+  "history": [],
+  "evidence": [
+   [
+    "is the reverse of a pin",
+    "a less valuable piece behind it is captured"
+   ]
+  ],
+  "facts": [
+   "skewer"
+  ]
+ },
+ {
+  "id": "paraphrase-14",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "How should I think on each turn so I don't hang pieces?",
+  "history": [],
+  "evidence": [
+   [
+    "do a blunder check",
+    "first look at all checks"
+   ]
+  ],
+  "facts": [
+   "checks|blunder"
+  ]
+ },
+ {
+  "id": "paraphrase-15",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "The queens are traded. Should my king keep hiding or come out?",
+  "history": [],
+  "evidence": [
+   [
+    "centralise the king early",
+    "the king becomes a strong fighting piece"
+   ]
+  ],
+  "facts": [
+   "cent|active|come out|fighting"
+  ]
+ },
+ {
+  "id": "paraphrase-16",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "I have an extra pawn far away from everything else in a pawn ending. How do I use it?",
+  "history": [],
+  "evidence": [
+   [
+    "the enemy king must go and stop it"
+   ]
+  ],
+  "facts": [
+   "king"
+  ]
+ },
+ {
+  "id": "paraphrase-17",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "Where can I put my horse so that no pawn can ever kick it away?",
+  "history": [],
+  "evidence": [
+   [
+    "where a piece cannot be chased away"
+   ]
+  ],
+  "facts": [
+   "outpost|d5|e5"
+  ]
+ },
+ {
+  "id": "paraphrase-18",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "I don't want to memorise much and want the same plan with White against everything. What should I play?",
+  "history": [],
+  "evidence": [
+   [
+    "the same plan works against almost every Black setup"
+   ]
+  ],
+  "facts": [
+   "london"
+  ]
+ },
+ {
+  "id": "paraphrase-19",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "How long before an event should I stop learning new lines?",
+  "history": [],
+  "evidence": [
+   [
+    "one week of no new openings"
+   ]
+  ],
+  "facts": [
+   "week|7 days"
+  ]
+ },
+ {
+  "id": "paraphrase-20",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "What clock setting do we use for the practice games at the end of the week?",
+  "history": [],
+  "evidence": [
+   [
+    "15+10 time control"
+   ]
+  ],
+  "facts": [
+   "15 ?\\+ ?10"
+  ]
+ },
+ {
+  "id": "paraphrase-21",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "On which evening do we work on endings?",
+  "history": [],
+  "evidence": [
+   [
+    "Wednesday 18:00-19:30"
+   ]
+  ],
+  "facts": [
+   "wednesday"
+  ]
+ },
+ {
+  "id": "paraphrase-22",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "How do I get rid of the piece that protects h7 so that my queen can mate?",
+  "history": [],
+  "evidence": [
+   [
+    "a knight on f6 that defends h7"
+   ]
+  ],
+  "facts": [
+   "f6|captur|exchang"
+  ]
+ },
+ {
+  "id": "paraphrase-23",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "What does a rook achieve when it penetrates to the opponent's second row?",
+  "history": [],
+  "evidence": [
+   [
+    "A rook on the 7th attacks pawns from the side"
+   ]
+  ],
+  "facts": [
+   "pawn"
+  ]
+ },
+ {
+  "id": "paraphrase-24",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "In which defence does Black's queen come out already on move two?",
+  "history": [],
+  "evidence": [
+   [
+    "the queen is attacked and must move",
+    "The cost is the tempo lost with the queen"
+   ]
+  ],
+  "facts": [
+   "scandinavian"
+  ]
+ },
+ {
+  "id": "paraphrase-25",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "What can I do about my awful bishop that is stuck behind the e6 pawn?",
+  "history": [],
+  "evidence": [
+   [
+    "the bishop can be activated via"
+   ]
+  ],
+  "facts": [
+   "b6|a6|d7|b5"
+  ]
+ },
+ {
+  "id": "paraphrase-26",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "What should a new player aim for in the first ten moves?",
+  "history": [],
+  "evidence": [
+   [
+    "control the centre (e4, d4, e5, d5)",
+    "A practical checklist after about 10 moves"
+   ]
+  ],
+  "facts": [
+   "develop|castl|cent"
+  ]
+ },
+ {
+  "id": "paraphrase-27",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "Two kings face each other with one empty square between them. Who is happy about that?",
+  "history": [],
+  "evidence": [
+   [
+    "The side NOT to move 'has the opposition'"
+   ]
+  ],
+  "facts": [
+   "not to move|other king|opposition"
+  ]
+ },
+ {
+  "id": "paraphrase-28",
+  "type": "paraphrase",
+  "split": "dev",
+  "question": "My kid keeps drawing by accident with a queen against a bare king. Any advice?",
+  "history": [],
+  "evidence": [
+   [
+    "Watch out for stalemate"
+   ]
+  ],
+  "facts": [
+   "stalemate"
+  ]
+ },
+ {
+  "id": "paraphrase-29",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "Which opening gives up the f-pawn on move two for an attack?",
+  "history": [],
+  "evidence": [
+   [
+    "offers the f-pawn"
+   ]
+  ],
+  "facts": [
+   "king's gambit"
+  ]
+ },
+ {
+  "id": "paraphrase-30",
+  "type": "paraphrase",
+  "split": "test",
+  "question": "How often does the coach look at my opening notebook?",
+  "history": [],
+  "evidence": [
+   [
+    "checked by the coach once per month"
+   ]
+  ],
+  "facts": [
+   "month"
+  ]
+ },
+ {
+  "id": "notation-01",
+  "type": "notation",
+  "split": "dev",
+  "question": "My game on Lichess was labelled C42. Which beginner mistake should I avoid as Black?",
+  "history": [],
+  "evidence": [
+   [
+    "3...Nxe4? is a classic beginner mistake",
+    "in the Petrov trap"
+   ]
+  ],
+  "facts": [
+   "Nxe4"
+  ]
+ },
+ {
+  "id": "notation-02",
+  "type": "notation",
+  "split": "test",
+  "question": "What are the plans for both sides in E97?",
+  "history": [],
+  "evidence": [
+   [
+    "The plans are opposite"
+   ]
+  ],
+  "facts": [
+   "queenside|kingside|f5|c5"
+  ]
+ },
+ {
+  "id": "notation-03",
+  "type": "notation",
+  "split": "test",
+  "question": "Which opening is B12 and what is Black's idea?",
+  "history": [],
+  "evidence": [
+   [
+    "The Caro-Kann prepares"
+   ]
+  ],
+  "facts": [
+   "caro"
+  ]
+ },
+ {
+  "id": "notation-04",
+  "type": "notation",
+  "split": "dev",
+  "question": "What are Black's main setups in A87?",
+  "history": [],
+  "evidence": [
+   [
+    "Main setups: the Stonewall"
+   ]
+  ],
+  "facts": [
+   "stonewall|leningrad"
+  ]
+ },
+ {
+  "id": "notation-05",
+  "type": "notation",
+  "split": "test",
+  "question": "What is the point of 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4?",
+  "history": [],
+  "evidence": [
+   [
+    "pins the c3 knight"
+   ]
+  ],
+  "facts": [
+   "pin|e4"
+  ]
+ },
+ {
+  "id": "notation-06",
+  "type": "notation",
+  "split": "test",
+  "question": "What are White's main tries after 1.e4 d6 2.d4 Nf6 3.Nc3 g6?",
+  "history": [],
+  "evidence": [
+   [
+    "White's main tries: the Austrian"
+   ]
+  ],
+  "facts": [
+   "austrian|f4|150"
+  ]
+ },
+ {
+  "id": "notation-07",
+  "type": "notation",
+  "split": "dev",
+  "question": "1.d4 d5 2.c4 c6: what is Black aiming for?",
+  "history": [],
+  "evidence": [
+   [
+    "keeping the c8 bishop free",
+    "aims for a solid structure and active"
+   ]
+  ],
+  "facts": [
+   "bishop|solid"
+  ]
+ },
+ {
+  "id": "notation-08",
+  "type": "notation",
+  "split": "test",
+  "question": "I reached 1.d4 Nf6 2.c4 g6 3.Nc3 d5. What is the main line?",
+  "history": [],
+  "evidence": [
+   [
+    "4.cxd5 Nxd5 5.e4 Nxc3"
+   ]
+  ],
+  "facts": [
+   "cxd5"
+  ]
+ },
+ {
+  "id": "notation-09",
+  "type": "notation",
+  "split": "test",
+  "question": "What is D85 about?",
+  "history": [],
+  "evidence": [
+   [
+    "gives White a big pawn centre and then attacks"
+   ]
+  ],
+  "facts": [
+   "cent|gr[üu]nfeld"
+  ]
+ },
+ {
+  "id": "notation-10",
+  "type": "notation",
+  "split": "dev",
+  "question": "In E04, what does White's g2 bishop do?",
+  "history": [],
+  "evidence": [
+   [
+    "presses along the long diagonal"
+   ]
+  ],
+  "facts": [
+   "diagonal|queenside"
+  ]
+ },
+ {
+  "id": "notation-11",
+  "type": "notation",
+  "split": "test",
+  "question": "How should Black attack the pawn chain in C02?",
+  "history": [],
+  "evidence": [
+   [
+    "Against pawn chains Black attacks the base"
+   ]
+  ],
+  "facts": [
+   "c5|base"
+  ]
+ },
+ {
+  "id": "notation-12",
+  "type": "notation",
+  "split": "test",
+  "question": "What setup does White usually choose in B76?",
+  "history": [],
+  "evidence": [
+   [
+    "Yugoslav Attack with Be3"
+   ]
+  ],
+  "facts": [
+   "yugoslav|Be3|f3"
+  ]
+ },
+ {
+  "id": "notation-13",
+  "type": "notation",
+  "split": "dev",
+  "question": "What should Black play after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5?",
+  "history": [],
+  "evidence": [
+   [
+    "Black should play 5...Na5"
+   ]
+  ],
+  "facts": [
+   "Na5"
+  ]
+ },
+ {
+  "id": "notation-14",
+  "type": "notation",
+  "split": "test",
+  "question": "What happens after 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5?",
+  "history": [],
+  "evidence": [
+   [
+    "regains the pawn with 5...Qd4"
+   ]
+  ],
+  "facts": [
+   "Qd4"
+  ]
+ },
+ {
+  "id": "notation-15",
+  "type": "notation",
+  "split": "test",
+  "question": "After 1.e4 e5 2.f4 exf4, what does White usually play and why?",
+  "history": [],
+  "evidence": [
+   [
+    "White usually plays 3.Nf3 to prevent"
+   ]
+  ],
+  "facts": [
+   "Nf3"
+  ]
+ },
+ {
+  "id": "notation-16",
+  "type": "notation",
+  "split": "dev",
+  "question": "What replies does Black have in C45?",
+  "history": [],
+  "evidence": [
+   [
+    "Black's main replies are 4...Bc5"
+   ]
+  ],
+  "facts": [
+   "Bc5|Nf6"
+  ]
+ },
+ {
+  "id": "notation-17",
+  "type": "notation",
+  "split": "test",
+  "question": "After 1.e4 d5 2.exd5 Qxd5 3.Nc3, where should the queen go?",
+  "history": [],
+  "evidence": [
+   [
+    "usually to a5 or d6"
+   ]
+  ],
+  "facts": [
+   "a5|d6"
+  ]
+ },
+ {
+  "id": "notation-18",
+  "type": "notation",
+  "split": "test",
+  "question": "My database says A29. What kind of opening is that?",
+  "history": [],
+  "evidence": [
+   [
+    "1...e5 (Reversed Sicilian)"
+   ]
+  ],
+  "facts": [
+   "english|reversed"
+  ]
+ },
+ {
+  "id": "notation-19",
+  "type": "notation",
+  "split": "dev",
+  "question": "What is White's idea in A07?",
+  "history": [],
+  "evidence": [
+   [
+    "attacks it from the flanks with c4"
+   ]
+  ],
+  "facts": [
+   "c4|flank|fianchetto"
+  ]
+ },
+ {
+  "id": "notation-20",
+  "type": "notation",
+  "split": "test",
+  "question": "What is the standard freeing plan for Black in D37?",
+  "history": [],
+  "evidence": [
+   [
+    "free the position with ...c5 or ...e5"
+   ]
+  ],
+  "facts": [
+   "c5|e5"
+  ]
+ },
+ {
+  "id": "notation-21",
+  "type": "notation",
+  "split": "test",
+  "question": "What variation is 1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 and what structure does it give?",
+  "history": [],
+  "evidence": [
+   [
+    "Panov-Botvinnik 3.exd5 cxd5 4.c4"
+   ]
+  ],
+  "facts": [
+   "panov|isolated"
+  ]
+ },
+ {
+  "id": "notation-22",
+  "type": "notation",
+  "split": "dev",
+  "question": "Which sharp lines come up in D45?",
+  "history": [],
+  "evidence": [
+   [
+    "leads to sharp lines like the Meran"
+   ]
+  ],
+  "facts": [
+   "meran|botvinnik"
+  ]
+ },
+ {
+  "id": "notation-23",
+  "type": "notation",
+  "split": "test",
+  "question": "What is the main line of D17?",
+  "history": [],
+  "evidence": [
+   [
+    "3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5"
+   ]
+  ],
+  "facts": [
+   "dxc4|a4|Bf5"
+  ]
+ },
+ {
+  "id": "notation-24",
+  "type": "notation",
+  "split": "test",
+  "question": "What is 1.d4 f5 2.e4 called?",
+  "history": [],
+  "evidence": [
+   [
+    "Staunton Gambit 2.e4"
+   ]
+  ],
+  "facts": [
+   "staunton"
+  ]
+ },
+ {
+  "id": "followup-01",
+  "type": "followup",
+  "split": "dev",
+  "question": "And how exactly do I win it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Lucena position?"
+   },
+   {
+    "role": "assistant",
+    "content": "It is the key winning position in rook and pawn versus rook."
+   }
+  ],
+  "evidence": [
+   [
+    "move your rook to the 4th rank"
+   ]
+  ],
+  "facts": [
+   "4th|fourth|bridge"
+  ]
+ },
+ {
+  "id": "followup-02",
+  "type": "followup",
+  "split": "test",
+  "question": "What mistake do people usually make in it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "Tell me about the Caro-Kann."
+   },
+   {
+    "role": "assistant",
+    "content": "Black prepares ...d5 with ...c6 and keeps a solid structure."
+   }
+  ],
+  "evidence": [
+   [
+    "Common mistake: delaying development"
+   ]
+  ],
+  "facts": [
+   "develop|h4|space"
+  ]
+ },
+ {
+  "id": "followup-03",
+  "type": "followup",
+  "split": "test",
+  "question": "What are the plans for each side?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the King's Indian Defence?"
+   },
+   {
+    "role": "assistant",
+    "content": "Black lets White take the centre and strikes back later."
+   }
+  ],
+  "evidence": [
+   [
+    "The plans are opposite"
+   ]
+  ],
+  "facts": [
+   "queenside|kingside|f5|c5"
+  ]
+ },
+ {
+  "id": "followup-04",
+  "type": "followup",
+  "split": "dev",
+  "question": "And what happens the day after?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What do we do at the club on Friday?"
+   },
+   {
+    "role": "assistant",
+    "content": "Training games with analysis afterwards."
+   }
+  ],
+  "evidence": [
+   [
+    "Saturday 11:00: rapid club tournament"
+   ]
+  ],
+  "facts": [
+   "tournament|11:00"
+  ]
+ },
+ {
+  "id": "followup-05",
+  "type": "followup",
+  "split": "test",
+  "question": "And as Black against 1.d4?",
+  "history": [
+   {
+    "role": "user",
+    "content": "I'm rated 1000. What should I play as White in our club?"
+   },
+   {
+    "role": "assistant",
+    "content": "Coach Aidana recommends 1.e4 and the Italian Game."
+   }
+  ],
+  "evidence": [
+   [
+    "play the Queen's Gambit Declined with 2...e6"
+   ]
+  ],
+  "facts": [
+   "queen's gambit declined|QGD"
+  ]
+ },
+ {
+  "id": "followup-06",
+  "type": "followup",
+  "split": "test",
+  "question": "And against 1.d4?",
+  "history": [
+   {
+    "role": "user",
+    "content": "I'm rated 1400. What should I play as Black against 1.e4 in our club?"
+   },
+   {
+    "role": "assistant",
+    "content": "The Sicilian Najdorf or 1...e5 with the Berlin Defence."
+   }
+  ],
+  "evidence": [
+   [
+    "the main defence is the Nimzo-Indian"
+   ]
+  ],
+  "facts": [
+   "nimzo"
+  ]
+ },
+ {
+  "id": "followup-07",
+  "type": "followup",
+  "split": "dev",
+  "question": "How do I spot them in my own games?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is a fork?"
+   },
+   {
+    "role": "assistant",
+    "content": "One piece attacks two or more enemy pieces at once."
+   }
+  ],
+  "evidence": [
+   [
+    "How to find forks"
+   ]
+  ],
+  "facts": [
+   "undefended|loose|knight"
+  ]
+ },
+ {
+  "id": "followup-08",
+  "type": "followup",
+  "split": "test",
+  "question": "How do I get out of one?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is a pin?"
+   },
+   {
+    "role": "assistant",
+    "content": "A line piece attacks a piece that cannot move without exposing a more valuable one."
+   }
+  ],
+  "evidence": [
+   [
+    "How to break a pin"
+   ]
+  ],
+  "facts": [
+   "interpos|block|counter|move"
+  ]
+ },
+ {
+  "id": "followup-09",
+  "type": "followup",
+  "split": "test",
+  "question": "Give me a typical example.",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is a skewer?"
+   },
+   {
+    "role": "assistant",
+    "content": "It is the reverse of a pin."
+   }
+  ],
+  "evidence": [
+   [
+    "a rook check along a rank forces the king"
+   ]
+  ],
+  "facts": [
+   "rook"
+  ]
+ },
+ {
+  "id": "followup-10",
+  "type": "followup",
+  "split": "dev",
+  "question": "When does it not work?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Greek Gift?"
+   },
+   {
+    "role": "assistant",
+    "content": "The bishop sacrifice Bxh7+ against a castled king."
+   }
+  ],
+  "evidence": [
+   [
+    "the sacrifice may fail"
+   ]
+  ],
+  "facts": [
+   "g5|g6|h6|defen"
+  ]
+ },
+ {
+  "id": "followup-11",
+  "type": "followup",
+  "split": "test",
+  "question": "What do people usually get wrong there?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Philidor position?"
+   },
+   {
+    "role": "assistant",
+    "content": "The basic draw in rook and pawn versus rook."
+   }
+  ],
+  "evidence": [
+   [
+    "passive defence with the rook on the back rank too early"
+   ]
+  ],
+  "facts": [
+   "passive|back rank"
+  ]
+ },
+ {
+  "id": "followup-12",
+  "type": "followup",
+  "split": "test",
+  "question": "Why is the bishop such a problem?",
+  "history": [
+   {
+    "role": "user",
+    "content": "How does the French Defence start?"
+   },
+   {
+    "role": "assistant",
+    "content": "1.e4 e6 2.d4 d5."
+   }
+  ],
+  "evidence": [
+   [
+    "blocked by the e6 pawn"
+   ]
+  ],
+  "facts": [
+   "e6|block"
+  ]
+ },
+ {
+  "id": "followup-13",
+  "type": "followup",
+  "split": "dev",
+  "question": "Does it have any drawbacks?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Dutch Defence?"
+   },
+   {
+    "role": "assistant",
+    "content": "Black answers 1.d4 with 1...f5 and fights for e4."
+   }
+  ],
+  "evidence": [
+   [
+    "slightly weakens Black's king"
+   ]
+  ],
+  "facts": [
+   "king|e8|weak"
+  ]
+ },
+ {
+  "id": "followup-14",
+  "type": "followup",
+  "split": "test",
+  "question": "Which replies does White have?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Nimzo-Indian?"
+   },
+   {
+    "role": "assistant",
+    "content": "Black pins the c3 knight with ...Bb4."
+   }
+  ],
+  "evidence": [
+   [
+    "Main replies: 4.e3 (Rubinstein)"
+   ]
+  ],
+  "facts": [
+   "e3|Qc2|a3"
+  ]
+ },
+ {
+  "id": "followup-15",
+  "type": "followup",
+  "split": "test",
+  "question": "What is the price for that?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Scandinavian?"
+   },
+   {
+    "role": "assistant",
+    "content": "Black challenges e4 at once with 1...d5."
+   }
+  ],
+  "evidence": [
+   [
+    "The cost is the tempo lost with the queen"
+   ]
+  ],
+  "facts": [
+   "tempo|queen"
+  ]
+ },
+ {
+  "id": "followup-16",
+  "type": "followup",
+  "split": "dev",
+  "question": "Can you show me the classic sequence?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is a smothered mate?"
+   },
+   {
+    "role": "assistant",
+    "content": "A knight mates a king surrounded by its own pieces."
+   }
+  ],
+  "evidence": [
+   [
+    "Nf7+ Kg8, Nh6+"
+   ]
+  ],
+  "facts": [
+   "Nh6|Qg8"
+  ]
+ },
+ {
+  "id": "followup-17",
+  "type": "followup",
+  "split": "test",
+  "question": "What if it hasn't moved yet?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the rule of the square?"
+   },
+   {
+    "role": "assistant",
+    "content": "It tells whether a king can catch a passed pawn."
+   }
+  ],
+  "evidence": [
+   [
+    "a pawn on its starting rank can move two squares"
+   ]
+  ],
+  "facts": [
+   "two squares|one rank|further"
+  ]
+ },
+ {
+  "id": "followup-18",
+  "type": "followup",
+  "split": "test",
+  "question": "How do I play against it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is an isolated queen's pawn?"
+   },
+   {
+    "role": "assistant",
+    "content": "A d-pawn with no friendly pawns on the c- and e-files."
+   }
+  ],
+  "evidence": [
+   [
+    "blockade the square in front of it"
+   ]
+  ],
+  "facts": [
+   "blockad"
+  ]
+ },
+ {
+  "id": "followup-19",
+  "type": "followup",
+  "split": "dev",
+  "question": "Is there anything bad about it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the London System?"
+   },
+   {
+    "role": "assistant",
+    "content": "A setup with an early Bf4 and the c3-d4-e3 pyramid."
+   }
+  ],
+  "evidence": [
+   [
+    "rarely gives a big advantage"
+   ]
+  ],
+  "facts": [
+   "advantage|middlegame"
+  ]
+ },
+ {
+  "id": "followup-20",
+  "type": "followup",
+  "split": "test",
+  "question": "And what do I have to do during the game itself?",
+  "history": [
+   {
+    "role": "user",
+    "content": "How do I prepare for a tournament at our club?"
+   },
+   {
+    "role": "assistant",
+    "content": "One week of no new openings and enough sleep."
+   }
+  ],
+  "evidence": [
+   [
+    "write down every move"
+   ]
+  ],
+  "facts": [
+   "write|CCT|30 seconds|phone"
+  ]
+ },
+ {
+  "id": "followup-21",
+  "type": "followup",
+  "split": "test",
+  "question": "What can Black do about it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Catalan?"
+   },
+   {
+    "role": "assistant",
+    "content": "A Queen's Gambit setup with a kingside fianchetto."
+   }
+  ],
+  "evidence": [
+   [
+    "Black chooses between the Open Catalan"
+   ]
+  ],
+  "facts": [
+   "dxc4|open|closed"
+  ]
+ },
+ {
+  "id": "followup-22",
+  "type": "followup",
+  "split": "dev",
+  "question": "How do I look for it?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is overloading?"
+   },
+   {
+    "role": "assistant",
+    "content": "A piece has to defend two things at once."
+   }
+  ],
+  "evidence": [
+   [
+    "list what each enemy defender protects"
+   ]
+  ],
+  "facts": [
+   "list|defend|two"
+  ]
+ },
+ {
+  "id": "followup-23",
+  "type": "followup",
+  "split": "test",
+  "question": "How is removing the defender different from that?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is deflection?"
+   },
+   {
+    "role": "assistant",
+    "content": "Forcing an enemy piece away from an important duty."
+   }
+  ],
+  "evidence": [
+   [
+    "the defender is destroyed rather than forced to move"
+   ]
+  ],
+  "facts": [
+   "destroy|eliminat|captur"
+  ]
+ },
+ {
+  "id": "switch-01",
+  "type": "switch",
+  "split": "dev",
+  "question": "What time is the Monday tactics session?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Lucena position?"
+   },
+   {
+    "role": "assistant",
+    "content": "It is the key winning position in rook and pawn versus rook."
+   }
+  ],
+  "evidence": [
+   [
+    "Monday 18:00-19:30"
+   ]
+  ],
+  "facts": [
+   "18:00|6 ?pm"
+  ]
+ },
+ {
+  "id": "switch-02",
+  "type": "switch",
+  "split": "test",
+  "question": "What is a double check?",
+  "history": [
+   {
+    "role": "user",
+    "content": "Tell me about the Italian Game."
+   },
+   {
+    "role": "assistant",
+    "content": "White puts the bishop on c4 and aims at f7."
+   }
+  ],
+  "evidence": [
+   [
+    "A double check (both pieces give check)"
+   ]
+  ],
+  "facts": [
+   "both|two|king move"
+  ]
+ },
+ {
+  "id": "switch-03",
+  "type": "switch",
+  "split": "test",
+  "question": "Which opening should a player rated 1000 choose as White in our club?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What homework do we get every week?"
+   },
+   {
+    "role": "assistant",
+    "content": "10 puzzles per day and one annotated game."
+   }
+  ],
+  "evidence": [
+   [
+    "As White, play 1.e4 and the Italian Game"
+   ]
+  ],
+  "facts": [
+   "italian"
+  ]
+ },
+ {
+  "id": "switch-04",
+  "type": "switch",
+  "split": "dev",
+  "question": "How do I checkmate with a king and a rook?",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the Sicilian Dragon?"
+   },
+   {
+    "role": "assistant",
+    "content": "A Sicilian with ...g6 and the bishop on g7."
+   }
+  ],
+  "evidence": [
+   [
+    "The rook cuts off the king along a rank or file"
+   ]
+  ],
+  "facts": [
+   "box|rook"
+  ]
+ },
+ {
+  "id": "multi-01",
+  "type": "multi",
+  "split": "dev",
+  "question": "Compare the Lucena and Philidor positions: which one wins and which one draws?",
+  "history": [],
+  "evidence": [
+   [
+    "most important winning position in rook"
+   ],
+   [
+    "the basic draw in rook and pawn versus rook"
+   ]
+  ],
+  "facts": [
+   "lucena[^.]*win|win[^.]*lucena",
+   "philidor[^.]*dr[ae]w|dr[ae]w[^.]*philidor"
+  ]
+ },
+ {
+  "id": "multi-02",
+  "type": "multi",
+  "split": "test",
+  "question": "What is the difference between deflection and overloading?",
+  "history": [],
+  "evidence": [
+   [
+    "Deflection forces an enemy piece away"
+   ],
+   [
+    "must defend two things at once"
+   ]
+  ],
+  "facts": [
+   "away|lure|force",
+   "two"
+  ]
+ },
+ {
+  "id": "multi-03",
+  "type": "multi",
+  "split": "test",
+  "question": "Where does Black's light-squared bishop go in the Caro-Kann compared with the French?",
+  "history": [],
+  "evidence": [
+   [
+    "the light-squared bishop is not locked in"
+   ],
+   [
+    "blocked by the e6 pawn",
+    "like the c8 bishop in the French Defence"
+   ]
+  ],
+  "facts": [
+   "f5|g4",
+   "e6|block|lock"
+  ]
+ },
+ {
+  "id": "multi-04",
+  "type": "multi",
+  "split": "dev",
+  "question": "What does the club recommend against 1.d4 for beginners and for the intermediate group?",
+  "history": [],
+  "evidence": [
+   [
+    "play the Queen's Gambit Declined with 2...e6"
+   ],
+   [
+    "the main defence is the Nimzo-Indian"
+   ]
+  ],
+  "facts": [
+   "queen's gambit declined|QGD",
+   "nimzo"
+  ]
+ },
+ {
+  "id": "multi-05",
+  "type": "multi",
+  "split": "test",
+  "question": "What is the difference between a pin and a skewer?",
+  "history": [],
+  "evidence": [
+   [
+    "cannot move without exposing a more valuable piece"
+   ],
+   [
+    "is the reverse of a pin"
+   ]
+  ],
+  "facts": [
+   "cannot move|can't move|expos",
+   "revers|valuable"
+  ]
+ },
+ {
+  "id": "multi-06",
+  "type": "multi",
+  "split": "test",
+  "question": "How does Black treat the centre in the King's Indian and in the Grünfeld?",
+  "history": [],
+  "evidence": [
+   [
+    "Black lets White occupy the centre, then strikes"
+   ],
+   [
+    "gives White a big pawn centre and then attacks"
+   ]
+  ],
+  "facts": [
+   "e5|c5|strike",
+   "attack"
+  ]
+ },
+ {
+  "id": "multi-07",
+  "type": "multi",
+  "split": "dev",
+  "question": "What do I need for official rated tournaments, and when are the qualifying club games played?",
+  "history": [],
+  "evidence": [
+   [
+    "at least 20 games in the Saturday"
+   ],
+   [
+    "Saturday 11:00: rapid club tournament"
+   ]
+  ],
+  "facts": [
+   "\\b20\\b",
+   "11:00|saturday"
+  ]
+ },
+ {
+  "id": "multi-08",
+  "type": "multi",
+  "split": "test",
+  "question": "Which basic mates should a beginner master and on which day does the club train them?",
+  "history": [],
+  "evidence": [
+   [
+    "use the queen to restrict the enemy king",
+    "the 'box method'"
+   ],
+   [
+    "basic mates with queen and rook"
+   ]
+  ],
+  "facts": [
+   "rook",
+   "wednesday"
+  ]
+ },
+ {
+  "id": "multi-09",
+  "type": "multi",
+  "split": "test",
+  "question": "Where does White's bishop belong in the London and in the Catalan?",
+  "history": [],
+  "evidence": [
+   [
+    "dark-squared bishop to f4 early"
+   ],
+   [
+    "presses along the long diagonal"
+   ]
+  ],
+  "facts": [
+   "f4",
+   "g2|diagonal"
+  ]
+ },
+ {
+  "id": "multi-10",
+  "type": "multi",
+  "split": "dev",
+  "question": "What is the difference between a smothered mate and a back-rank mate?",
+  "history": [],
+  "evidence": [
+   [
+    "knight checkmate against a king surrounded"
+   ],
+   [
+    "the king is trapped by its own pawns in front of it"
+   ]
+  ],
+  "facts": [
+   "knight",
+   "rook|queen"
+  ]
+ },
+ {
+  "id": "unanswerable-01",
+  "type": "unanswerable",
+  "split": "dev",
+  "question": "How much does club membership cost per month?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-02",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "What is the address of the club?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-03",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "Who won the last World Championship match?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-04",
+  "type": "unanswerable",
+  "split": "dev",
+  "question": "How do I mate with a bishop and a knight?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-05",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "What is the main line of the Benko Gambit?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-06",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "What is the idea of Alekhine's Defence?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-07",
+  "type": "unanswerable",
+  "split": "dev",
+  "question": "Can I get a refund if I miss a lesson?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-08",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "When does the club's summer camp start?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-09",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "How do I cook plov?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-10",
+  "type": "unanswerable",
+  "split": "dev",
+  "question": "Which laptop should I buy for chess engines?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-11",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "What is the phone number of coach Aidana?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ },
+ {
+  "id": "unanswerable-12",
+  "type": "unanswerable",
+  "split": "test",
+  "question": "How does castling work in Chess960?",
+  "history": [],
+  "evidence": [],
+  "facts": []
+ }
+]
