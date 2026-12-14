@@ -1,7 +1,5 @@
 # ♞ ChessMentor — a RAG chess coach
 
-**Demo video:** [Google Drive](https://drive.google.com/file/d/1cbENwHG0ECcT8HUtfE3l1UjM4Bvrx8Dq/view?usp=drive_link) (see [docs/video_script.md](docs/video_script.md))
-
 > **Module 4, Advanced RAG.** This folder continues the [Module 3 system](../03-rag/).
 > **The report is in [REPORT.md](REPORT.md)**: metrics, evaluation set, four iterations and conclusions.
 > Evidence Recall@5 on held-out questions grew from 0.632 to 0.965 (**+53%**),
